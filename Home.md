@@ -1,5 +1,3 @@
-Documentation in Progress
-
 * Quick Start with Measure Platform 
    * Installation
    * First Steps
