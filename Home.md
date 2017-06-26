@@ -22,6 +22,6 @@
       * Measure Specification with Modelio
       * Measure Implementation
       * Measure Packaging
-      * Measure Implementation and Deployment : The SVN Monitoring complet example
+      * The SVNMonitoring  Measure : A complet example
 
 
