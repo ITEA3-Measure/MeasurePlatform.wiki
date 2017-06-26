@@ -1,4 +1,4 @@
-* Quick Start with Measure Platform 
+* [Quick Start with Measure Platform](https://github.com/ITEA3-Measure/Measures/wiki/CognitiveComplexity-Measure)
    * Installation
    * First Steps
 * User Documentation
