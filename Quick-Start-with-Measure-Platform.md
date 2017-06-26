@@ -7,8 +7,6 @@ The measure platform is a tool dedicated to measure, analyse, and visualise the 
 * Allow visualization tools to expose the extracted results in an easy-readable fashion, so allowing a quick understanding of the situation and the possible actions that can be taken to improve the diverse stages of the software lifecycle.
 * Provide Avanced Analysis apply to collected measurement and to contextual data related to the measurement collect process itself.
 
-<img src="http://img11.hostingpics.net/pics/885399measure1.png" width="300">
-
-<img src="http://img11.hostingpics.net/pics/963635measure2.png" width="300">
-
-In this section , we will 
+In this documentation, we will present how to deploy the measure platform and hwe will provide a quick overview of the mais features of the platform.
+1. [Platform Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
+2. [First Steps with the Platform](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/First-Steps)
