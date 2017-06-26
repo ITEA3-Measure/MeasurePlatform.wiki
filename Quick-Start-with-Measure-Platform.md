@@ -8,3 +8,4 @@ The Measure platform as bean build in context of Measure ITEA 3 project .The goa
 
 <img src="http://img11.hostingpics.net/pics/963635measure2.png" width="300">
 
+In this section , we will 
