@@ -1,6 +1,6 @@
 * [Quick Start with Measure Platform](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Quick-Start-with-Measure-Platform)
-   * Installation
-   * First Steps
+   * [Platform Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
+   * [First Steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/First-Steps)
 * User Documentation
    * Users & Access Right
    * Measure Management
