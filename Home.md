@@ -1,9 +1,27 @@
 * Quick Start with Measure Platform 
    * Installation
    * First Steps
-* Measure Platform Developement 
+* User Documentation
+   * Users & Access Right
+   * Measure Management
+       * Deploy a Measure
+       * Deploy a Client Side Measure
+       * Instanciate and Execute a Measure
+   * Measure Visualisation
+        * Create a Project
+        * Manage Project Phases
+        * Visualise a simple Measure
+        * Visualise a complex measure created with Kibana
+   * Monitor Measure Collect     
+   * Notification System
+   * Analysis Tools
+* Developers Documentation
    * Developement Environment Installation
    * Measure Platform Architecture
-* Measure Platform Documentation
+   * Implemente a new Measure
+      * Measure Specification with Modelio
+      * Measure Implementation
+      * Measure Packaging
+      * Measure Implementation and Deployment : The SVN Monitoring complet example
 
 
