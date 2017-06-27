@@ -36,7 +36,7 @@ Edit the application.properties file :
 
 Property| Description | Default Value
 ------------------------- | -------------|-------------
-**spring.datasource.url** | URL JDBC of connetion with the database ex: "jdbc:mysql://"+ ip of computer in which is installed MySQL +"/" +  database name.|jdbc:mysql://localhost/measureplatform
+**spring.datasource.url** | JDBC  URL of the database ex: "jdbc:mysql://"+ ip of computer in which is installed MySQL +"/" +  database name.|jdbc:mysql://localhost/measureplatform
 **spring.datasource.username**| Loign MySQL.|root
 **spring.datasource.password**|Password MySQL.|root
 **spring.datasource.driver-class-name**|Driver JDBC for MySQL|com.mysql.jdbc.Driver
