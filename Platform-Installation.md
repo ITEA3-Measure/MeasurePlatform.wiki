@@ -27,10 +27,6 @@ The Measure Platform can be executed in Linux or Windows system indifferently.To
 
 # Configure the platform
 
-The packaged platform is composed of 2 files.
-* A jar file
-* The property file named  "application.properties"
-
 Edit the application.properties file :
 
 
