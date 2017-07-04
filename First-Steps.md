@@ -3,12 +3,12 @@ At Deployment, the measure platform is created with 2 defaults accounts:
 
 1. **Administrator account**
 
-* Right Type : Administrator
+* Right Type :Platform Administrator
 * Login : admin
 * Password : admin
 
 2. **User account**
-* Right Type  : User
+* Right Type  : Platform User
 * Login : user
 * Password : user
 
