@@ -21,11 +21,11 @@ In **Measure > Measure Catalogue** menu :
 1. Select the measure to upload. You can for example use the **RandomGenerator** toys measure available at this url: https://github.com/ITEA3-Measure/Measures/blob/master/Examples/RandomGenerator/RandomGenerator.zip
 1. Upload the Measure.
 
-![uploadmeasure1.png]()
+![uploadmeasure1.png](https://img4.hostingpics.net/pics/140315uploadmeasure1.png)
 
 The measure **RandomGenerator ** has bean uploaded on the platform.
 
-![uploadmeasure2.png]()
+![uploadmeasure2.png](https://img4.hostingpics.net/pics/413827uploadmeasure2.png)
 ### Create a New Project
 
 To create a new project :
@@ -34,11 +34,11 @@ To create a new project :
 1. Fill the Ptoject mane field.
 1. Create the project.
 
-![createproject1.png]()
+![createproject1.png](https://img4.hostingpics.net/pics/187795createproject1.png)
 
 The Project has bean created:
 
-![createproject2.png]()
+![createproject2.png](https://img4.hostingpics.net/pics/416039createproject2.png)
 ### Create a Measure Instance
 To start to collect measurements related to the project, it is now required to instanciate and configure the uploaded measure.
 
@@ -56,7 +56,7 @@ On **Measure > Measure Instances** page:
 
 The instance has bean created : 
 
-![createinstance2.png]()
+![createinstance2.png](https://img4.hostingpics.net/pics/443265createinstance2.png)
 ### Test the Measure
 
 You can now test the execution of the measure.
@@ -64,7 +64,7 @@ You can now test the execution of the measure.
 1. Select the Test Measure button.
 1. See the Test result.
 
-![testmeasure1.png]()
+![testmeasure1.png](https://img4.hostingpics.net/pics/875197testmeasure1.png)
 
 If the test is a success, you can now schedule the measure execution
 ### Schedule the Measure
@@ -73,11 +73,11 @@ If the test is a success, you can now schedule the measure execution
 1. The schedule execution delay has to be parametred on the measure instance.If it's not already done edit the measure instance to fill this parameter.
 1. Activate the scheduling.
 
-![measurescheduling1.png]()
+![measurescheduling1.png](https://img4.hostingpics.net/pics/915821measurescheduling1.png)
 
 Once activated, the measure collect process can be monitored form the **Platform > Measure Collect** page.
 
-![measurescheduling2.png]()
+![measurescheduling2.png](https://img4.hostingpics.net/pics/329565measurescheduling2.png)
 ### Visualize the Measure
 1. Go to project catalogue page and select your project.
 1. Edit the page layout
@@ -88,9 +88,9 @@ Once activated, the measure collect process can be monitored form the **Platform
 1. Select the size of the  visualization.
 1. Create the visualization
 
-![measurevisualisation1.png]()
+![measurevisualisation1.png](https://img4.hostingpics.net/pics/342229displaymeasure1.png)
 
 The visualisation is created : 
 
-![measurevisualisation2.png]()
-![measurevisualisation2.png]()
+![measurevisualisation2.png](https://img4.hostingpics.net/pics/870790displaymeasure2.png)
+
