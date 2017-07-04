@@ -12,8 +12,7 @@ At Deployment, the measure platform is created with 2 defaults accounts:
 * Login : user
 * Password : user
 
-You should change the password of this account as soon as possible after platform deployment.
-For more information related to the User Account management, please refer to the related section in MeasurePlatform documentation.
+You should change the password of this account as soon as possible after platform deployment. For more information related to the User Account management, please refer to the related section in MeasurePlatform documentation.
 
 ### Upload a Measure
 
