@@ -30,7 +30,7 @@ The measure **RandomGenerator ** has bean uploaded on the platform.
 
 To create a new project :
 1. Go to the Project Catalogue page.
-2. Click on the Create Project button.
+1. Click on the Create Project button.
 1. Fill the Ptoject mane field.
 1. Create the project.
 
@@ -40,9 +40,42 @@ The Project has bean created:
 
 ![createproject2.png]()
 ### Create a Measure Instance
+To start to collect measurements related to the project, it is now required to instanciate and configure the uploaded measure.
 
+On **Measure > Measure Instances** page:
+1. Go to the Measure Instance page
+1. Select your project.
+1. Click on **Measure Instance Creation** button
+1. Select the measure to instanciate
+1. File the Instance Name field
+1. Define Measure parameters
+1. Configure the automated scheduling of the measure  interval of time between 2 execution of the measure in milisecondes)
+1. Create the Measure Instance.
+
+![createinstance1.png]()
+
+The instance has bean created : 
+
+![createinstance2.png]()
 ### Test the Measure
 
+You can now test the execution of the measure.
+1. Go to the Measure Instance page.
+1. Select the Test Measure button.
+1. See the Test result.
+
+![testmeasure1.png]()
+
+If the test is a success, you can now schedule the measure execution
 ### Schedule the Measure
 
+1. Go to the Measure Instance page.
+1. The schedule execution delay has to be parametred on the measure instance.If it's not already done edit the measure instance to fill this parameter.
+1.Activate the scheduling.
+
+![measurescheduling1.png]()
+
+Once activated, the measure collect process can be monitored form the **Platform > Measure Collect** page.
+
+![measurescheduling2.png]()
 ### Visualize the Measure
