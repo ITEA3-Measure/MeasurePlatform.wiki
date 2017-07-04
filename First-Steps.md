@@ -71,7 +71,7 @@ If the test is a success, you can now schedule the measure execution
 
 1. Go to the Measure Instance page.
 1. The schedule execution delay has to be parametred on the measure instance.If it's not already done edit the measure instance to fill this parameter.
-1.Activate the scheduling.
+1. Activate the scheduling.
 
 ![measurescheduling1.png]()
 
@@ -79,3 +79,18 @@ Once activated, the measure collect process can be monitored form the **Platform
 
 ![measurescheduling2.png]()
 ### Visualize the Measure
+1. Go to project catalogue page and select your project.
+1. Edit the page layout
+1. Create a new Measure visualization
+1. Select the measure to visualize
+1. Select the type og Graph
+1. Select the interval of time of the graph
+1. Select the size of the  visualization.
+1. Create the visualization
+
+![measurevisualisation1.png]()
+
+The visualisation is created : 
+
+![measurevisualisation2.png]()
+![measurevisualisation2.png]()
