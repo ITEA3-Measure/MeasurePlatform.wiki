@@ -52,7 +52,7 @@ On **Measure > Measure Instances** page:
 1. Configure the automated scheduling of the measure  interval of time between 2 execution of the measure in milisecondes)
 1. Create the Measure Instance.
 
-![createinstance1.png](https://www.hostingpics.net/viewer.php?id=318427createinstance1.png)
+![createinstance1.png](https://img4.hostingpics.net/pics/318427createinstance1.png)
 
 The instance has bean created : 
 
