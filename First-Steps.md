@@ -15,7 +15,7 @@ At Deployment, the measure platform is created with 2 defaults accounts:
 You should change the password of this account as soon as possible after platform deployment. For more information related to the User Account management, please refer to the related section in MeasurePlatform documentation.
 
 ### Deploy a Measure
-In **Measure > Measure Catalogue ** menu :
+In **Measure > Measure Catalogue** menu :
 1. Open the Measure Catalogue page
 1. Click on the Measure deployment button
 1. Select the measure to upload. You can for example use the **RandomGenerator** toys measure available at this url: https://github.com/ITEA3-Measure/Measures/blob/master/Examples/RandomGenerator/RandomGenerator.zip
