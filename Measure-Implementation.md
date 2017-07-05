@@ -32,6 +32,21 @@ Public interface IDerivedMeasure {
 
 
 ### Generate a Maven Project from Measure Specification
-It is possible to generate an maven implementation project directly form a measure specification in the Modelio project.
+It is possible to generate an maven implementation project directly form a measure specification in the Modelio project. To generate an implementation project 👍 
+
+<img src="https://img4.hostingpics.net/pics/140918smmdesigner7.png" width="500"/>
+
+1. Select your Measure in the model explorer [1]
+1. Generate the project [2] : Right Click -> SMM Designer -> Generate Measure.
+1. The java implementation project has bean generated on the project space of the modelio project.
+
+### Implement the Measure with Eclipse.
+
+* Open the implementation project in Eclipse
+* Visualise the MetaData.xml file
+* Implement the Measure
+
+
+
 
 
