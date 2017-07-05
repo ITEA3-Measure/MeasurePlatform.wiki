@@ -29,6 +29,7 @@ The Measure Platform can be executed in Linux or Windows system indifferently.To
 
 Edit the application.properties file :
 
+## General Properties
 
 Property| Description | Default Value
 ------------------------- | -------------|-------------
@@ -39,6 +40,22 @@ Property| Description | Default Value
 **measure.repository.path**|Past of an empty directory which will be used to store upladed measures.| c:/MeasurePlatform/storage
 **measure.kibana.adress**|Ip Adress of the Kibana istallation.|localhost:5601
 **server.port**|Port of the MeasurePlatform web application |80
+
+
+## Mail Server configuration
+In order to register new users, you have to configure a mail server.
+
+Property| Description | Default Value
+-------| --------|-----
+spring.mail.host|Url of the mail service|smtp.gmail.com
+spring.mail.port|Port of the mail service|587
+spring.mail.username|Login of the mail account|
+spring.mail.password|Password of the mail account|
+spring.mail.protocol|mail protocole|smtp
+spring.mail.tls|-|true
+spring.mail.properties.mail.smtp.auth|-|true
+spring.mail.properties.mail.smtp.starttls.enable|-|true
+spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 
 # Start the Platform
 1. **Start MySQL**
