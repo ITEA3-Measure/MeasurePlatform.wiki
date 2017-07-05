@@ -1,4 +1,4 @@
-### Measure Implementation Overview
+# Measure Implementation Overview
 SMM Measures are implemented in Java.The implementation appears as a jar file which contain a compiled java application developed using services provider by the SMMMeasureApi library.
 
 ![](https://img4.hostingpics.net/pics/993923smmdesigner6.png)
@@ -31,20 +31,31 @@ Public interface IDerivedMeasure {
 * getProperties(): Provide a way for the Measure Platform to communicate properties to the Derived Measure implementation.
 
 
-### Generate a Maven Project from Measure Specification
-It is possible to generate an maven implementation project directly form a measure specification in the Modelio project. To generate an implementation project 👍 
-
-<img src="https://img4.hostingpics.net/pics/140918smmdesigner7.png" width="500"/>
+# Generate a Maven Project from Measure Specification
+It is possible to generate an maven implementation project directly form a measure specification in the Modelio project. To generate an implementation project :  
 
 1. Select your Measure in the model explorer [1]
 1. Generate the project [2] : Right Click -> SMM Designer -> Generate Measure.
 1. The java implementation project has bean generated on the project space of the modelio project.
 
-### Implement the Measure with Eclipse.
+<img src="https://img4.hostingpics.net/pics/140918smmdesigner7.png" width="500"/>
 
-* Open the implementation project in Eclipse
-* Visualise the MetaData.xml file
-* Implement the Measure
+# Implement the Measure with Eclipse IDE.
+
+### Open the implementation project in Eclipse IDE
+The generated implementation project is a maven project. .
+
+In Eclipse, the project can be imported as an existing maven project:
+1. File -> Import -> Maven -> Existing Maven Project.
+1. Select the directory in which the implementation project has bean generated [1].
+1. In the Projects list, select the pom.xml corresptonding to your measure [2].
+1. Click on finish to import the project [3].
+
+<img src="https://img4.hostingpics.net/pics/968010smmdesigner8.png" width="400"/>
+
+
+### Visualise the MetaData.xml file
+### Implement the Measure
 
 
 
