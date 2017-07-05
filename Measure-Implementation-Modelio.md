@@ -57,5 +57,5 @@ Steps:
 ***
 
 * [Measure Specification with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Specification)
-* [Measure-Implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
-* [Measure Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
+* [Measure Implementation with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
+* [Measure Packaging with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
