@@ -42,15 +42,24 @@ The Measure Unite is the Data Model of the Measure. It represent the structure o
 To specify the Measure Unite :
 1. Open the Measure diagram [1]
 1. Create a new Unit of Measure  [2]
-1. Create a Link unite between the measure and the Uite [3]
+1. Create a Link unite between the measure and the Unite [3]
 1. Add attributes under the Unite
  * Select the Unite
  * Richt Click -> Create element -> Attribute [4]
 
 ### Specify Measure Scope
 
+The Scope of the measure allow to model the environment in which the measure will be executed. Concretely, it allow to define parametrization points for the measure implementation
 
+<img src="https://img4.hostingpics.net/pics/921379smmdesigner5.png" width="500"/>
 
+To specify the Measure Scope:
+1. Open the Measure diagram [1]
+1. Create a new Scope [2]
+1. Create a Link scope between the measure and the Scope[3]
+1. Add attributes under the Scope
+ * Select the Scope
+ * Richt Click -> Create element -> Attribute [4]
 
 ### Add Measure description
 
