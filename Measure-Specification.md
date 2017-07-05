@@ -35,6 +35,18 @@ You can define relations between measures which are not model in the same catego
 
 ### Specify Measure Unite
 
+The Measure Unite is the Data Model of the Measure. It represent the structure of datas returned by the Measure.
+
+<img src="https://img4.hostingpics.net/pics/377518smmdesigner4.png" width="500"/>
+
+To specify the Measure Unite :
+1. Open the Measure diagram [1]
+1. Create a new Unit of Measure  [2]
+1. Create a Link unite between the measure and the Uite [3]
+1. Add attributes under the Unite
+ * Select the Unite
+ * Richt Click -> Create element -> Attribute [4]
+
 ### Specify Measure Scope
 
 
@@ -44,5 +56,4 @@ You can define relations between measures which are not model in the same catego
 
 In order to specify the description of each measure, scope and Units. The element to describe [1] must be selected and the Note View [2] must be used to include the content in the associated Description field [3].To add others information that will not be integrated in generated document, you can use another note of type Comment. Create a new note [4] and select the Comment type.
 
-![smmdesigner3.png](https://img4.hostingpics.net/pics/586511smmdesigner3.png)
-
+<img src="https://img4.hostingpics.net/pics/586511smmdesigner3.png" width="500"/>
