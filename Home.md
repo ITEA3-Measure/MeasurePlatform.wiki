@@ -1,7 +1,8 @@
 * [Quick Start with Measure Platform](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Quick-Start-with-Measure-Platform)
    * [Platform Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
    * [First Steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/First-Steps)
-* User Documentation
+
+### User Documentation
    * Users & Access Right
    * Measure Management
        * Deploy a Measure
@@ -15,7 +16,7 @@
    * Monitor Measure Collect     
    * Notification System
    * Analysis Tools
-* Developers Documentation
+### Developers Documentation
    * [Developement Environment Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Developement-Environment-Installation)
    * [Measure Platform Architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
    *  [Implemente a new Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
