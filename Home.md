@@ -29,6 +29,6 @@
         * [Measure Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
 
       * [Manual Measure Implementation and Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Manual-Measure-Implementation)
-      * [GitHubMonitoring Measure : A complet example](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/GitHubMonitoring-Measure)
+      * [GitHubMonitoring Measure : A complet example of measure implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/GitHubMonitoring-Measure)
 
 
