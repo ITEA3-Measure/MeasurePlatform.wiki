@@ -1,0 +1,1 @@
+Even if we recommend to use Modelio and his extension dedicated to SMM Modeling, you still have the ability to implement and package manually yours measures.
