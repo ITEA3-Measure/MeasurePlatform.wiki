@@ -30,18 +30,15 @@ The MeasurePlatform source code is hosted on GitHub. To retrive it, you can :
 * Download it as Zip file : https://github.com/ITEA3-Measure/MeasurePlatform
 * Clone the Git repository
     * Install git : https://git-scm.com/downloads
-    * Clone the repository : git clone https://github.com/ITEA3-Measure/MeasurePlatform.git
+    * Clone the repository : `git clone https://github.com/ITEA3-Measure/MeasurePlatform.git`
 
-
-
-
-
-# Build the Application
+You can now import the MeasurePlatform as a new Maven project in Eclipse.
 
 # Configure the platform
 
-Edit the application.properties file :
+Edit the application.properties file which is at root of the project :
 
+## General Properties
 
 Property| Description | Default Value
 ------------------------- | -------------|-------------
@@ -53,11 +50,29 @@ Property| Description | Default Value
 **measure.kibana.adress**|Ip Adress of the Kibana istallation.|localhost:5601
 **server.port**|Port of the MeasurePlatform web application |80
 
-# Start the Platform
+## Mail Server configuration
+In order to register new users, you have to configure a mail server.
+
+Property| Description | Default Value
+-------| --------|-----
+spring.mail.host|Url of the mail service|smtp.gmail.com
+spring.mail.port|Port of the mail service|587
+spring.mail.username|Login of the mail account|
+spring.mail.password|Password of the mail account|
+spring.mail.protocol|mail protocole|smtp
+spring.mail.tls|-|true
+spring.mail.properties.mail.smtp.auth|-|true
+spring.mail.properties.mail.smtp.starttls.enable|-|true
+spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
+
+# Start the Application 
 1. **Start MySQL**
 1. **Start Elasticsearch :** ./elasticsearch-5.4.0/bin/elasticsearch
 1. **Start Kibana:**./kibana-5.4.0/bin/kibana
-1. **Start the Measure platform :** java -jar measure-platform-0.0.1-SNAPSHOT.jar
-
+1. **Start the Measure platform :**
+* **From Elcipse As Release** : Select the "MeasurePlatformApp.java" file and Right Click > Run as > Java Application
+![runapp1.png](https://img4.hostingpics.net/pics/499655runapp1.png)
+* **From Elcipse As Debug**  : Select the "MeasurePlatformApp.java" file and Right Click > Debug as > Java Application
+![runapp2.png](https://img4.hostingpics.net/pics/315986runapp2.png)
 
 To access to the platform : http://localhost:80/#/
