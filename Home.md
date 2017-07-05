@@ -17,7 +17,7 @@
    * Analysis Tools
 * Developers Documentation
    * [Developement Environment Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Developement-Environment-Installation)
-   * Measure Platform Architecture
+   * [Measure Platform Architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
    * Implemente a new Measure
       * Measure Specification with Modelio
       * Measure Implementation
