@@ -23,12 +23,18 @@ The Measure Platform can be executed in Linux or Windows system indifferently.To
 * Download and install the jdk8 in youe environment :http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ## Eclipse IDE
-* Downloade ans install 
+* Downloade ans install  the laste version of Eclipse IDE for Java EE Developers: https://www.eclipse.org/downloads/eclipse-packages/
 
-# Download the Application Source Code
+# Retrive the MeasurePlatform Source Code
+The MeasurePlatform source code is hosted on GitHub. To retrive it, you can :
+* Download it as Zip file : https://github.com/ITEA3-Measure/MeasurePlatform
+* Clone the Git repository
+    * Install git : https://git-scm.com/downloads
+    * Clone the repository : git clone https://github.com/ITEA3-Measure/MeasurePlatform.git
 
-* Download the last released version of the MeasurePlatform : https://github.com/ITEA3-Measure/MeasurePlatform/releases
-* Uzip the platform in your tool directory.
+
+
+
 
 # Build the Application
 
