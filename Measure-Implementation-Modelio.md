@@ -54,4 +54,8 @@ Steps:
 
 [3] Click to install the module in the project
 
+***
 
+* [Measure Specification with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Specification)
+* [Measure-Implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
+* [Measure Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
