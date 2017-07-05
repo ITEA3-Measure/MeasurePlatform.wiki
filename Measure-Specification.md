@@ -1,14 +1,23 @@
 ### SMM Specification Organization
 
-* **Create a Measure Specification** :
+* **Create an SMM Model** : 
+
+1. Select the root Package in the Explorer
+1. Right Clic -> SMM Designer -> SMM Model
 
 * **Create a Library** : The SMM model is composed of Libraries [3]. Each library contains some categories [4].  A library allows organizing measures related to the same domain hierarchy. In this example, libraries are organized around phases of the software development process. 
 
 ![smmdesigner1.png](https://img4.hostingpics.net/pics/136881smmdesigner1.png)
 
+1. Select the SMM Model
+1. Right Clic -> SMM Designer -> Measure Library
+
 * **Create a category** : They are used to group in the same context related measures. As example, if a Collective Measure is defined, which aggregates data of a direct measure, it is convenient to define these two measures in the same category.The Library diagram, [1] provides graphical tools to create a new Category [2].
 
 ![smmdesigner2.png](https://img4.hostingpics.net/pics/336492smmdesigner2.png)
+
+1. Select the Measure Library
+1. Right Clic -> SMM Designer -> Measure Category
 
 The category diagram will allow required to model the relations between these measures and other measures. Direct Measures and Named measures are the only measures that do not depend on other measures. The number and kind of relation required depend on the type of the measure.
 
