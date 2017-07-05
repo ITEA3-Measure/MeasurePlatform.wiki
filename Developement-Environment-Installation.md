@@ -71,8 +71,11 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 1. **Start Kibana:**./kibana-5.4.0/bin/kibana
 1. **Start the Measure platform :**
 * **From Elcipse As Release** : Select the "MeasurePlatformApp.java" file and Right Click > Run as > Java Application
-![runapp1.png](https://img4.hostingpics.net/pics/499655runapp1.png)
+
+<img src="https://img4.hostingpics.net/pics/499655runapp1.png" width="400" height="400" />
+
 * **From Elcipse As Debug**  : Select the "MeasurePlatformApp.java" file and Right Click > Debug as > Java Application
-![runapp2.png](https://img4.hostingpics.net/pics/315986runapp2.png)
+
+<img src="https://img4.hostingpics.net/pics/315986runapp2.png" width="400" height="400" />
 
 To access to the platform : http://localhost:80/#/
