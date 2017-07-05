@@ -22,7 +22,7 @@ The Measure Platform can be executed in Linux or Windows system indifferently.To
 
 # Download the Platform
 
-* Download the last released version of the MeasurePlatform : https://github.com/ITEA3-Measure/MeasurePlatform/blob/master/MeasurePlatform.zip
+* Download the last released version of the MeasurePlatform : https://github.com/ITEA3-Measure/MeasurePlatform/releases
 * Uzip the platform in your tool directory.
 
 # Configure the platform
