@@ -6,9 +6,11 @@ A SMM Measure is a small and independent software component which allows retriev
 
 * A Derived Measure is used to define a combined measure which will calculate new measurements using one or more measurements stored on measure platform. To define a Direct Measure, the IDerivedMeasure has to be implemented. 
 
-In this section, we will describe how to specify,impelemnt and package a new measure which will be deployed on the measure platform.
+In this section, we will describe how to specify,impelemnt and package a new measure which will be deployed on the measure platform. The Modelio Modeling tool can be used to facilitate the specification, implementation and packaging of measures but it is also possible to implements the measure manualy.
 
-* [Measure Specification with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Specification)
-* [Measure-Implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
-* [Measure Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
-* [GitHubMonitoring Measure : A complet example](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/GitHubMonitoring-Measure)
+* [Measure Implementation using Modelio Modeling tool](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation-Modelio)
+    * [Measure Specification with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Specification)
+    * [Measure-Implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
+    * [Measure Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
+* [Manual Measure Implementation and Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Manual-Measure-Implementation)
+
