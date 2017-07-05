@@ -19,9 +19,9 @@
    * [Developement Environment Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Developement-Environment-Installation)
    * [Measure Platform Architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
    *  [Implemente a new Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
-      * Measure Specification with Modelio
-      * Measure Implementation
-      * Measure Packaging
-      * The SVNMonitoring  Measure : A complet example
+      * [Measure Specification with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Specification)
+      * [Measure-Implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
+      * [Measure Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
+      * [GitHubMonitoring Measure : A complet example](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/GitHubMonitoring-Measure)
 
 
