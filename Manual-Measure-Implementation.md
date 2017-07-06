@@ -16,3 +16,5 @@ The Packaged Measure is a simple ZIP organised as :
   - lib (Folder)
      - javalibrary1.jar (java library used by the implementation)
      - javalibrary2.jar
+
+![](https://img4.hostingpics.net/pics/905535smmdesigner10.png)
