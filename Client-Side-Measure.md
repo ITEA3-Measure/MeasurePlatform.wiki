@@ -1,8 +1,8 @@
 All Measures con't be executed in Server side. It's the case for example for Direct Measure which have to collect directly some data in physical world. To adress this, the Measure Platform provide an Agent, deploy on client side which allow to execute standard measure on client.
 
 # Install Agent
-
-
+1. Downloade the last packaging of the Agent: https://github.com/ITEA3-Measure/MeasureAgent/releases
+1. On your client, Unzip the Agent and configure it by feeling the application.properties file.
 
 **Configure the Agent**
 
@@ -10,7 +10,7 @@ All Measures con't be executed in Server side. It's the case for example for Dir
 |----------|-------------|
 | measure.repository.path|Path of local directory containing measures| 
 | measure.server.adress|Ip of MeasurePlatform Server| 
-| measure.agent.name|Name of the Agent| 
+| measure.agent.name|Name of the Agent (_Must be Unique_)| 
 
 Example : 
 
@@ -21,14 +21,47 @@ measure.agent.name= MyAgent
 ```
 
 # Build Agent
+You can also build the agent directly form GitHbu sources with Maven.
 
+```
 > mkdir ./measure-agent
 > cd ./measure-agent
 > git clone https://github.com/ITEA3-Measure/MeasureAgent.git
 > mvn package
+```
 
 # Deploy a Measure
 
+During the comfiguration, you have define the path of the storage foler, a directory which will contained the measures deployed on your agent.
+
+To deploy a measure : 
+1. Unzip the packaged Measure
+1. Coppy the unziped Measure on storage folder.
+
+Expected Directory Organisation Example : 
+
+```
+/agent/storage
+/agent/storage/RandomGenerator
+/agent/storage/RandomGenerator/RandomGenerator-1.0.0.jar
+/agent/storage/RandomGenerator/MeasureMetadata.xml
+ ```
+
 # Start Agent
 
-# Configure Measure Instance
+```
+java -jar measure-agent-1.0.0.jar
+```
+
+# Collect Measures
+
+**Visualise Agent on Server Side**
+
+When an agent is  started, it is automaticaly registre on the Measure Platform. The list of agents actualy registred on a MeasurePlatform can be consulted on the "Platform > Remote Agent" page.
+
+https://img4.hostingpics.net/pics/854078smmdesigner11.png
+
+**Visualise Available Measure**
+
+**Instanciate Client Side Measure**
+
