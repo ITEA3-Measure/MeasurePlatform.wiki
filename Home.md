@@ -6,13 +6,13 @@
    * Users & Access Right
    * Measure Management
        * Deploy a Measure
-       * Deploy a Client Side Measure
+       * [Deploy a Client Side Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Client-Side-Measure)
        * Instanciate and Execute a Measure
    * Measure Visualisation
         * Create a Project
         * Manage Project Phases
-        * Visualise a simple Measure
-        * Visualise a complex measure created with Kibana
+        * [Visualise a Simple Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Simple-Measure)
+        * [Visualise a Complex Measure with Kibana](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Complex-Measure)
    * Monitor Measure Collect     
    * Notification System
    * Analysis Tools
