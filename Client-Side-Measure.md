@@ -59,9 +59,18 @@ java -jar measure-agent-1.0.0.jar
 
 When an agent is  started, it is automaticaly registre on the Measure Platform. The list of agents actualy registred on a MeasurePlatform can be consulted on the "Platform > Remote Agent" page.
 
-https://img4.hostingpics.net/pics/854078smmdesigner11.png
+![](https://img4.hostingpics.net/pics/854078smmdesigner11.png)
 
 **Visualise Available Measure**
 
+The measures  deploy on agents can be visualise on the Measure Catalogue page like others measures deploy on server. The **Host** indicate the name of the agent which provide this measure.
+
+![](https://img4.hostingpics.net/pics/831434smmdesigner12.png)
+
+
 **Instanciate Client Side Measure**
+
+Like server side measures, you have to create an instance of a client side measure in order to collect it.
+![](https://https://img4.hostingpics.net/pics/562247smmdesigner13.png)
+The only differences whith server side measure it that, at this time is in not possible to execute once an client side measure. The client side measure instance has to be scheduled.
 
