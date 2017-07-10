@@ -71,6 +71,8 @@ The measures  deploy on agents can be visualise on the Measure Catalogue page li
 **Instanciate Client Side Measure**
 
 Like server side measures, you have to create an instance of a client side measure in order to collect it.
-![](https://https://img4.hostingpics.net/pics/562247smmdesigner13.png)
+
+![](https://img4.hostingpics.net/pics/562247smmdesigner13.png)
+
 The only differences whith server side measure it that, at this time is in not possible to execute once an client side measure. The client side measure instance has to be scheduled.
 
