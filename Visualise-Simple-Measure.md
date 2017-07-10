@@ -28,16 +28,20 @@ A visaulisation can be added :
 
 3. Configure the new Visualisation
 <img src="https://img4.hostingpics.net/pics/517008smmdesigner16.png" width="400"/>
+
 [1] : In Mode Standard
+
 [2] : Select the Measure Instance to visualise
+
 [3] : Select the Type of graphic
+
 [4] : Select the displayed perode of time
+
 [5] : Select the size of the visualisation
+
 [6] : Indiquate if this graphic will be automaticly refreshed
+
 [7] : Add a name and /or a description for this visualisation
-
-
-***
  
 
 
