@@ -1,4 +1,4 @@
-All Measures con't be executed in Server side. It's the case for example for Direct Measure which have to collect directly some data in physical world. To adress this, the Measure Platform provide an Agent, deploy on client side which allow to execute standard measure on client.
+Not all Measures can be executed on Server side. This is the case for example for Direct Measures which have to collect directly some data in physical world. To address this, the Measure Platform provide an Agent, deployed on client side which allows to execute standard measure on client.
 
 # Install Agent
 1. Downloade the last packaging of the Agent: https://github.com/ITEA3-Measure/MeasureAgent/releases
@@ -21,7 +21,7 @@ measure.agent.name= MyAgent
 ```
 
 # Build Agent
-You can also build the agent directly form GitHbu sources with Maven.
+You can also build the agent directly form GitHub sources with Maven.
 
 ```
 > mkdir ./measure-agent
@@ -32,11 +32,11 @@ You can also build the agent directly form GitHbu sources with Maven.
 
 # Deploy a Measure
 
-During the comfiguration, you have define the path of the storage foler, a directory which will contained the measures deployed on your agent.
+During the comfiguration, you have define the path of the storage folder, a directory which will contain the measures deployed on your agent.
 
 To deploy a measure : 
 1. Unzip the packaged Measure
-1. Coppy the unziped Measure on storage folder.
+1. Copy the unziped Measure on storage folder.
 
 Expected Directory Organisation Example : 
 
@@ -57,7 +57,7 @@ java -jar measure-agent-1.0.0.jar
 
 **Visualise Agent on Server Side**
 
-When an agent is  started, it is automaticaly registre on the Measure Platform. The list of agents actualy registred on a MeasurePlatform can be consulted on the "Platform > Remote Agent" page.
+When an agent is  started, it is automaticaly registred on the Measure Platform. The list of agents actually registered on the Measure Platform can be consulted on the "Platform > Remote Agent" page.
 
 ![](https://img4.hostingpics.net/pics/854078smmdesigner11.png)
 
@@ -74,5 +74,5 @@ Like server side measures, you have to create an instance of a client side measu
 
 ![](https://img4.hostingpics.net/pics/562247smmdesigner13.png)
 
-The only differences whith server side measure it that, at this time is in not possible to execute once an client side measure. The client side measure instance has to be scheduled.
+The only differences to a server-side measure it that, at this time it is not possible to execute once a client-side measure. The client-side measure instance has to be scheduled.
 
