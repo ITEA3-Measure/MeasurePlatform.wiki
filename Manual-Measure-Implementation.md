@@ -7,7 +7,7 @@ An SMM Measure is composed of several artefactes : The **java implementation** o
 ### Java Measure Project Template
 
 * Create Manualy a new Java Project
-You can create manualy a new Standard Java 8 project to implement your measure.To implement a valide measure you will have to integrate the last version of SMMMeasureApi library in your project (https://github.com/ITEA3-Measure/SMMMeasureApi)
+You can create manualy a new Standard Java 8 project to implement your measure.To implement a valide measure you will have to integrate the 0.2.08 version of SMMMeasureApi library in your project (https://github.com/ITEA3-Measure/SMMMeasureApi)
 
 The library is also available as Maven dependency :
 ```xml
