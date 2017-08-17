@@ -21,7 +21,7 @@ The library is also available as Maven dependency :
   <dependency>
     <groupId>org.measure.smmmeasure.api</groupId>
     <artifactId>SMMMeasureApi</artifactId>
-    <version>0.3.00</version>
+    <version>0.2.08</version>
   </dependency>	
 </dependencies>
 ```
