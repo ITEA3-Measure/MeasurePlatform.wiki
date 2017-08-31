@@ -22,11 +22,12 @@ In the last part of the project we will develop also a component for software me
 
 The evaluation consists of **5 scenarios** which cover the MEASURE tooling available now. 
 
-For each scenarion we provide a short description and a link to a survey where you can provide feedback.
+For each scenario we provide a short description and a link to a survey where you can provide feedback.
+We need this feedback until the end of September.
 
-Additionally, for very specific problems you can directly create an issue in GitHub (<https://github.com/ITEA3-Measure/MeasurePlatform/issues>) or write an email to Alessandra Bagnato (alessandra.bagnato@softeam.fr)
+Additionally, for very specific problems or suggestions, you can directly [create an issue in GitHub](https://github.com/ITEA3-Measure/MeasurePlatform/issues) or write an email to Alessandra Bagnato (alessandra.bagnato@softeam.fr)
 
-#### Sce1. Evaluation of the local installation procedures of MEASURE Platform
+#### Scenario 1. Evaluation of the local installation procedure of MEASURE Platform
 
-#### 2. Evaluation of the MEASURE platform v1.0 and measures
+#### Scenario 2. Evaluation of the MEASURE Platform and the measures
 
