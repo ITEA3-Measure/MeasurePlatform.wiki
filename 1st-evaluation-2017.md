@@ -36,7 +36,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 * [Platform installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
 * [Development environment installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Development-Environment-Installation)
 
-**Survey**: [link to survey for scenario 1]
+**Survey**: [link to survey for scenario 1](https://goo.gl/forms/WBVZxdsPH5WYpVN82)
 
 **Suggested evaluator roles**: DevOps, software engineer 
 ***
