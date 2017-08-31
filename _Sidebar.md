@@ -21,7 +21,7 @@ User Documentation
 Developers Documentation
 * [Development Environment Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Development-Environment-Installation)
 * [Measure Platform Architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
-* [Implemente a new Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
+* [Implement a new Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
   * [Measure Implementation using Modelio Modeling tool](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation-Modelio)
   * [Measure Specification with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Specification)
   * [Measure Implementation with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
@@ -32,6 +32,6 @@ Developers Documentation
   * [Measure Packaging with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
 
   * [Manual Measure Implementation and Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Manual-Measure-Implementation)
-* [GitHubMonitoring Measure : A complet example of measure implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/GitHubMonitoring-Measure)
+* [GitHubMonitoring Measure: A complete example of a measure implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/GitHubMonitoring-Measure)
 
 
