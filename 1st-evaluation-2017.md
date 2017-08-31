@@ -27,7 +27,8 @@ The evaluation consists of **5 scenarios** which cover the MEASURE tooling avail
 For each scenario we provide a short description and a link to a survey where you can provide feedback.
 We need this feedback until the end of September. We also suggested evaluator roles for each scenario.
 
-Additionally, for very specific problems or suggestions, you can directly [create an issue in GitHub](https://github.com/ITEA3-Measure/MeasurePlatform/issues) or write an email to Alessandra Bagnato (alessandra.bagnato@softeam.fr)
+Additionally, for very specific problems or suggestions, you can directly [create an issue in GitHub](https://github.com/ITEA3-Measure/MeasurePlatform/issues) or write an email to Alessandra Bagnato (alessandra.bagnato@softeam.fr).
+
 ***
 ### Scenario 1. Evaluation of the local installation procedure of MEASURE Platform
 
@@ -36,7 +37,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 * [Platform installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
 * [Development environment installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Development-Environment-Installation)
 
-**Survey**: [link to survey for scenario 1](https://goo.gl/forms/WBVZxdsPH5WYpVN82)
+**Survey**: [link to survey for scenario 1](https://goo.gl/forms/WBVZxdsPH5WYpVN82){:target="_blank"}
 
 **Suggested evaluator roles**: DevOps, software engineer 
 ***
@@ -83,5 +84,6 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 ***
 Thank you!
+
 MEASURE team
 
