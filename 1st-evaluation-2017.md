@@ -1,6 +1,8 @@
 Dear evaluator,
 
-Please find below the information needed for the first evaluation of the MEASURE platform. Your feedback is much appreciated!
+Please find below the information needed for the first evaluation of the MEASURE Platform. 
+
+Your feedback is much appreciated!
 
 ### About MEASURE project
 
@@ -36,7 +38,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Survey**: [link to survey for scenario 1]
 
-**Suggested evaluator roles**: DevOps, Software Engineer 
+**Suggested evaluator roles**: DevOps, software engineer 
 ***
 ### Scenario 2. Evaluation of the MEASURE Platform and the measures
 
@@ -48,7 +50,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Survey**: [link to survey for scenario 2]
 
-**Suggested evaluator roles**: Software Engineer, Project Manager
+**Suggested evaluator roles**: software engineer, project manager
 
 ***
 ### Scenario 3. Evaluation of two integrated measurement tools (MMT, EMIT)
@@ -57,19 +59,27 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Survey**: [link to survey for scenario 3]
 
-**Suggested evaluator roles**: Software Engineer, DevOps, 
+**Suggested evaluator roles**: software engineer, DevOps 
 
 ***
-### Scenario 4. Evaluation of the extensibility of the platform.
+### Scenario 4. Evaluation of the extensibility of the MEASURE platform
 
-**Description**: see wiki pages
+**Description**: Some common metrics are already provided (we embedded all the SonarCube metrics catalogue), but you can  develop specific metrics for your domain or needs. See wiki pages on how to do this:
 * [MEASURE Platform architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
 * [Implement a measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
 
 **Survey**: [link to survey for scenario 4]
 
-**Suggested evaluator roles**: Software Engineer 
+**Suggested evaluator roles**: software engineer 
 
+***
+### Scenario 5. Evaluation of the extensibility of the platform
+
+**Description**: 
+
+**Survey**: [link to survey for scenario 5]
+
+**Suggested evaluator roles**: project manager
 
 ***
 Thank you!
