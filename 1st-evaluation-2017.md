@@ -30,9 +30,9 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 ### Scenario 1. Evaluation of the local installation procedure of MEASURE Platform
 
 **Description**: see wiki pages
-* [Quick-Start-with-Measure-Platform](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Quick-Start-with-Measure-Platform)
-* [Platform-Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
-* [Developement-Environment-Installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Developement-Environment-Installation)
+* [Quick start with MEASURE Platform](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Quick-Start-with-Measure-Platform)
+* [Platform installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
+* [Development environment installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Development-Environment-Installation)
 
 **Survey**: [link to survey for scenario 1]
 
@@ -41,14 +41,34 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 ### Scenario 2. Evaluation of the MEASURE Platform and the measures
 
 **Description**: see wiki pages
-* [First-Steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/First-Steps)
-* [Client-Side-Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Client-Side-Measure)
-* [Visualise-Simple-Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Simple-Measure)
-* [Visualise-Complex-Measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Complex-Measure)
+* [First steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/First-Steps)
+* [Client-side measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Client-Side-Measure)
+* [Visualise a simple measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Simple-Measure)
+* [Visualise a complex measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Complex-Measure)
 
 **Survey**: [link to survey for scenario 2]
 
 **Suggested evaluator roles**: Software Engineer, Project Manager
+
+***
+### Scenario 3. Evaluation of two integrated measurement tools (MMT, EMIT)
+
+**Description**: available on September 12, 2017
+
+**Survey**: [link to survey for scenario 3]
+
+**Suggested evaluator roles**: Software Engineer, DevOps, 
+
+***
+### Scenario 4. Evaluation of the extensibility of the platform.
+
+**Description**: see wiki pages
+* [MEASURE Platform architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
+* [Implement a measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
+
+**Survey**: [link to survey for scenario 4]
+
+**Suggested evaluator roles**: Software Engineer 
 
 
 ***
