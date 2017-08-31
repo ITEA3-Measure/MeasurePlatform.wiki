@@ -1,7 +1,7 @@
-In this section, we will present how to setup a developement environment for the MeasurePlatform.
+In this section, we will present how to setup a development environment for the MeasurePlatform.
 
 # Prerequired
-The Measure Platform can be executed in Linux or Windows system indifferently.To be executed the platform reaquired the installotion of  a MySQL database, Elasticsearch, Kibana and Java 1.8.
+The Measure Platform can be executed both on Linux or Windows systems. For that, the platform requires the installation of:  MySQL, Elasticsearch, Kibana and Java 1.8.
 
 ## MySQL Installation
 
@@ -17,26 +17,26 @@ The Measure Platform can be executed in Linux or Windows system indifferently.To
 ## Kibana Installation
 
 * Downloade Kibana v 5.4 or above (as zip): https://www.elastic.co/downloads/kibana
-* Uzip the application in your tool directory.
+* Unzip the application in your tool directory.
 
 ## Java 1.8 Installation
-* Download and install the jdk8 in youe environment :http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+* Download and install the jdk8 in youe environment: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ## Eclipse IDE
-* Downloade ans install  the laste version of Eclipse IDE for Java EE Developers: https://www.eclipse.org/downloads/eclipse-packages/
+* Download and install the last version of Eclipse IDE for Java EE Developers: https://www.eclipse.org/downloads/eclipse-packages/
 
 # Retrive the MeasurePlatform Source Code
-The MeasurePlatform source code is hosted on GitHub. To retrive it, you can :
+The Measure Platform source code is hosted on GitHub. To retrive it, you can:
 * Download it as Zip file : https://github.com/ITEA3-Measure/MeasurePlatform
 * Clone the Git repository
-    * Install git : https://git-scm.com/downloads
-    * Clone the repository : `git clone https://github.com/ITEA3-Measure/MeasurePlatform.git`
+    * Install git: https://git-scm.com/downloads
+    * Clone the repository: `git clone https://github.com/ITEA3-Measure/MeasurePlatform.git`
 
-You can now import the MeasurePlatform as a new Maven project in Eclipse.
+You can now import the Measure Platform as a new Maven project in Eclipse.
 
 # Configure the platform
 
-Edit the application.properties file which is at root of the project :
+Edit the *application.properties* file which is at root of the project :
 
 ## General Properties
 
@@ -69,12 +69,12 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 1. **Start MySQL**
 1. **Start Elasticsearch :** ./elasticsearch-5.4.0/bin/elasticsearch
 1. **Start Kibana:**./kibana-5.4.0/bin/kibana
-1. **Start the Measure platform :**
-* **From Elcipse As Release** : Select the "MeasurePlatformApp.java" file and Right Click > Run as > Java Application
+1. **Start the Measure platform:**
+* **From Eclipse As Release**: Select the "MeasurePlatformApp.java" file and Right Click > Run as > Java Application
 
 <img src="https://img4.hostingpics.net/pics/499655runapp1.png" width="400" height="400" />
 
-* **From Elcipse As Debug**  : Select the "MeasurePlatformApp.java" file and Right Click > Debug as > Java Application
+* **From Eclipse As Debug**  : Select the "MeasurePlatformApp.java" file and Right Click > Debug as > Java Application
 
 <img src="https://img4.hostingpics.net/pics/315986runapp2.png" width="400" height="400" />
 
