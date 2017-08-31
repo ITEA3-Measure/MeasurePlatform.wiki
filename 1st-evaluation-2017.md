@@ -80,7 +80,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Survey**: [link to survey for scenario 5]
 
-**Suggested evaluator roles**: project manager
+**Suggested evaluator roles**: project manager, quality engineer
 
 ***
 Thank you!
