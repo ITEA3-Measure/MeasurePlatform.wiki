@@ -73,9 +73,9 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 **Suggested evaluator roles**: software engineer 
 
 ***
-### Scenario 5. Evaluation of the extensibility of the platform
+### Scenario 5. Evaluation of management advantages provided by the MEASURE platform
 
-**Description**: 
+**Description**: This is a business-oriented scenario. We would like to know if you think MEASURE platform has the potential to improve your work. Moreover, it would be great if you could provide some business requirements from your domain that could improve the ROI of the MEASURE platform. Last but not least, your ideas and needs on metrics analytics are also very helpful for our next development iteration.
 
 **Survey**: [link to survey for scenario 5]
 
