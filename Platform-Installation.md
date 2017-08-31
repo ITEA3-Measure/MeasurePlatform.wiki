@@ -26,6 +26,7 @@ The Measure Platform can be executed in both Linux or Windows systems. To be exe
 * Unzip the platform in your tool directory.
 
 # Configure the platform
+Platform is parametrize using a property file. This property file has to be put in the same folder of the measure-platform-0.0.1-SNAPSHOT.jar binary application.
 
 Edit the application.properties file :
 
