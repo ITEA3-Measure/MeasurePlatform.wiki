@@ -41,6 +41,11 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: DevOps, software engineer 
 ***
+
+**Expected result of the scenario**: MEASURE Platform up and running on evaluator machine
+ 
+**Expected time required to run this scenario**: 2 hours
+***
 ### Scenario 2. Evaluation of the MEASURE Platform and the measures
 
 **Description**: see wiki pages
@@ -53,6 +58,9 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer, project manager
 
+**Expected result of the scenario**: First MEASURE Platform dashboard   showing a simple measure and a complex measure  running on evaluator machine (screenshot required to be sent by email)
+ 
+**Expected time required to run this scenario**: 1 day
 ***
 ### Scenario 3. Evaluation of two integrated measurement tools (MMT, EMIT)
 
