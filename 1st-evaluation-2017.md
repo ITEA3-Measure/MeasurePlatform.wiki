@@ -97,10 +97,9 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 
 **Suggested evaluator roles**: project manager, data scientist, quality engineer
 
-Expected result of the scenario:  The final complete MEASURE Platform dashboard showing the measures running on evaluator machine to achieve the objectives of the tasks (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Analysis of the data visualized in the dashboard and analysis of help gathered for end users work crossing the information in the various metrics in his/her dashboard.
+**Expected result of the scenario**:  The final complete MEASURE Platform dashboard showing the measures running on evaluator machine to achieve the objectives of the tasks (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Analysis of the data visualized in the dashboard and analysis of help gathered for end users work crossing the information in the various metrics in his/her dashboard.
 
-Expected time required to run this scenario: 3 day
-***
+**Expected time required to run this scenario**: 3 day
 
 ***
 Thank you!
