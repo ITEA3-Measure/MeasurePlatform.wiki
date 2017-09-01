@@ -61,11 +61,11 @@ Additionally, for very specific problems or suggestions, you can directly [creat
  
 **Expected time required to run this scenario**: 1 day
 ***
-### Scenario 3. Evaluation of two integrated measurement tools (MMT, EMIT)
+### Scenario 3. Evaluation of two integrated measurement tools (MMT, EMIT) - to be started on 12th September
 
 **Description**: available on September 12, 2017
 
-**Survey**: please fill the [questionnaire for scenario 3] [TODO]
+**Survey**: please fill the [questionnaire for scenario 3] [TODO] - to be provided before 12th September
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
@@ -84,7 +84,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer 
 
-**Expected result of the scenario**: Develop a new measure and deploy it on the MEASURE Platform
+**Expected result of the scenario**: Develop a couple of new measures (ideally one simple and one complex measure) and deploy them on the MEASURE Platform
  
 **Expected time required to run this scenario**: 1 person-day
 
@@ -101,7 +101,7 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 
 **Suggested evaluator roles**: project manager, data scientist, quality engineer
 
-**Expected result of the scenario**:  The final complete MEASURE Platform dashboard (aka project) showing the measures running on evaluator machine to achieve the objectives of the tasks (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide also an analysis of the data visualized in the dashboard and analysis of help gathered for end users work crossing the information in the various metrics in his/her dashboard.
+**Expected result of the scenario**:  The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine to achieve the objectives of the tasks (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide also an analysis of the data visualized in the dashboard and analysis of help gathered for end users work crossing the information in the various metrics in his/her dashboard.
 
 **Expected time required to run this scenario**: 2 person-days
 
