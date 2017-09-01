@@ -69,6 +69,10 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
+**Expected result of the scenario**: Install and run MMT and EMIT and integrate their provided measures in your installed MEASURE platform. 
+ 
+**Expected time required to run this scenario**: 2 person-day
+
 ***
 ### Scenario 4. Evaluation of the extensibility of the MEASURE platform
 
