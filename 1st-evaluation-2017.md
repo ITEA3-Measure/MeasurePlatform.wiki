@@ -24,8 +24,7 @@ In the last part of the project we will develop also a component for software me
 
 The evaluation consists of **5 scenarios** which cover the MEASURE tooling available now. 
 
-For each scenario we provide a short description and a link to a survey where you can provide feedback.
-We need this feedback until the end of September. We also suggested evaluator roles for each scenario. 
+For each scenario we provide a short description, a link to a survey where you can provide feedback, expected outcome, suggested evaluator roles for each scenario, and an estimation on how much the evaluation may take. We need this feedback until the end of September.
 
 Additionally, for very specific problems or suggestions, you can directly [create an issue in GitHub](https://github.com/ITEA3-Measure/MeasurePlatform/issues) or write an email to Alessandra Bagnato (alessandra.bagnato@softeam.fr).
 
@@ -61,47 +60,47 @@ Additionally, for very specific problems or suggestions, you can directly [creat
  
 **Expected time required to run this scenario**: 1 day
 ***
-### Scenario 3. Evaluation of two integrated measurement tools (MMT, EMIT) - to be started on 12th September
+### Scenario 3. Evaluation of specific measures provided by MEASURE measurement tool providers - to be started on 12th September
 
-**Description**: available on September 12, 2017
+**Description**: (available in full on September 12, 2017) In this scenario, you will integrate in the MEASURE platform some specific measures developed inside MEASURE project by different partners (MMT, EMIT, IMT). For this, you will have to install certain tools from the monitoriing and green computing areas.
 
-**Survey**: please fill the [questionnaire for scenario 3] [TODO] - to be provided before 12th September
+**Survey**: please fill the [questionnaires for scenario 3] [TODO] - to be provided before 12th September
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
-**Expected result of the scenario**: Install and run MMT and EMIT and integrate their provided measures in your installed MEASURE platform. 
+**Expected result of the scenario**: Install and run MMT and EMIT tools and integrate their provided measures in your installed MEASURE platform.
  
-**Expected time required to run this scenario**: 2 person-day
+**Expected time required to run this scenario**: 2 person-days
 
 ***
 ### Scenario 4. Evaluation of the extensibility of the MEASURE platform
 
-**Description**: Some common metrics are already provided (we embedded all the SonarCube metrics catalogue), but you can  develop specific metrics for your domain or needs. See wiki pages on how to do this:
+**Description**: Some common metrics are already provided (we embedded all the SonarCube metrics catalogue), but you can  develop specific metrics for your domain or needs. See the following wiki pages on how to do this:
 * [MEASURE Platform architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
 * [Implement a measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
 
-**Survey**: please fill the [questionnaire for scenario 4](https://goo.gl/forms/cJsG4gOKYPugjYrk2)
+**Survey**: please fill the [questionnaire for scenario 4] - available on 8th of September
 
 **Suggested evaluator roles**: software engineer 
 
 **Expected result of the scenario**: Develop a couple of new measures (ideally one simple and one complex measure) and deploy them on the MEASURE Platform
  
-**Expected time required to run this scenario**: 1 person-day
+**Expected time required to run this scenario**: 1-2 person-days
 
 ***
 ### Scenario 5. Evaluation of management advantages provided by the MEASURE platform
 
-**Description**: This is a business-oriented scenario. We would like to know if you think MEASURE platform has the potential to improve your work. 
+**Description**: This is a business-oriented scenario. We would like to know if you think MEASURE platform has the potential to improve your work as a project manager and decision maker.
 
 Moreover, it would be great if you could provide some business requirements from your domain that could improve the ROI of the MEASURE platform. 
 
 Last but not least, your ideas and needs on metrics analytics are also very helpful for our next development iteration.
 
-**Survey**: please fill the [questionnaire for scenario 5](https://goo.gl/forms/cgZyuBVrUV8N1bxl1)
+**Survey**: please fill the [questionnaire for scenario 5] - available on 8th of September
 
 **Suggested evaluator roles**: project manager, data scientist, quality engineer
 
-**Expected result of the scenario**:  The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine to achieve the objectives of the tasks (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide an interpretation of the data visualized in the dashboard and what decisionsx could be made based on this information.
+**Expected result of the scenario**:  The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide an interpretation of the data visualized in the dashboard and what decisions could be made based on this information.
 
 **Expected time required to run this scenario**: 2 person-days
 
