@@ -7,12 +7,12 @@ The Measure Platform can be executed both on Linux or Windows systems. For that,
 
 * Download MySQL Community Server 5.7 or above : https://dev.mysql.com/downloads/mysql/
 * Install MySQL using the folloing instruction : https://dev.mysql.com/doc/refman/5.7/en/installing.html
-* Create an new database named "measureplatform".
+* Create a new database named "measureplatform".
 
 ## Elasticsearch Installation
 
-* Downloade Elasticsearch v 5.4 or above (as zip): https://www.elastic.co/downloads/elasticsearch
-* Uzip the application in your tool directory.
+* Downloade Elasticsearch 5.4 or above (as zip): https://www.elastic.co/downloads/elasticsearch
+* Unzip the application in your tool directory.
 
 ## Kibana Installation
 
@@ -27,7 +27,7 @@ The Measure Platform can be executed both on Linux or Windows systems. For that,
 
 # Retrive the MeasurePlatform Source Code
 The Measure Platform source code is hosted on GitHub. To retrive it, you can:
-* Download it as Zip file : https://github.com/ITEA3-Measure/MeasurePlatform
+* Download it as zip file : https://github.com/ITEA3-Measure/MeasurePlatform
 * Clone the Git repository
     * Install git: https://git-scm.com/downloads
     * Clone the repository: `git clone https://github.com/ITEA3-Measure/MeasurePlatform.git`
@@ -74,8 +74,8 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 
 <img src="https://img4.hostingpics.net/pics/499655runapp1.png" width="400" height="400" />
 
-* **From Eclipse As Debug**  : Select the "MeasurePlatformApp.java" file and Right Click > Debug as > Java Application
+* **From Eclipse As Debug**: Select the "MeasurePlatformApp.java" file and Right Click > Debug as > Java Application
 
 <img src="https://img4.hostingpics.net/pics/315986runapp2.png" width="400" height="400" />
 
-To access to the platform : http://localhost:80/#/
+To access to the platform: http://localhost:80/#/
