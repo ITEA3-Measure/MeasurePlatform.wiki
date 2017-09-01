@@ -44,7 +44,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
  
 **Expected time required to run this scenario**: 2 hours
 ***
-### Scenario 2. Evaluation of the MEASURE Platform and the measures
+### Scenario 2. Evaluation of the MEASURE Platform
 
 **Description**: see wiki pages
 * [First steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/First-Steps)
@@ -56,9 +56,9 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer, project manager
 
-**Expected result of the scenario**: First MEASURE Platform dashboard (aka project) showing a simple measure and a complex measure  running on evaluator machine (please send the screenshot by email or as a link to a shared file or uploaded file in the last two fields of the questionnaire)
+**Expected result of the scenario**: First MEASURE Platform project dashboard showing a simple measure and a complex measure  running on evaluator machine (please send the screenshot by email or as a link to a shared file or uploaded file in the last two fields of the questionnaire)
  
-**Expected time required to run this scenario**: 1 day
+**Expected time required to run this scenario**: 1 person-day
 ***
 ### Scenario 3. Evaluation of specific measures provided by MEASURE measurement tool providers - to be started on 12th September
 
