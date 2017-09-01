@@ -1,8 +1,8 @@
-Not all Measures can be executed on Server side. This is the case for example for Direct Measures which have to collect directly some data in physical world. To address this, the Measure Platform provide an Agent, deployed on client side which allows to execute standard measure on client.
+Not all measures can be executed on server side. This is the case for example for direct measures which have to collect directly some data in physical world. To address this, the MEASURE Platform provide an Agent, deployed on client side which allows to execute standard measure on client.
 
 # Install Agent
-1. Downloade the last packaging of the Agent: https://github.com/ITEA3-Measure/MeasureAgent/releases
-1. On your client, Unzip the Agent and configure it by feeling the application.properties file.
+1. Download the last packaging of the Agent: https://github.com/ITEA3-Measure/MeasureAgent/releases
+1. On your client, unzip the agent and configure it by feeling the *application.properties* file.
 
 **Configure the Agent**
 
@@ -38,7 +38,7 @@ To deploy a measure :
 1. Unzip the packaged Measure
 1. Copy the unziped Measure on storage folder.
 
-Expected Directory Organisation Example : 
+Expected Directory Organisation Example: 
 
 ```
 /agent/storage
@@ -67,12 +67,11 @@ The measures  deploy on agents can be visualise on the Measure Catalogue page li
 
 ![](https://img4.hostingpics.net/pics/831434smmdesigner12.png)
 
-
 **Instanciate Client Side Measure**
 
-Like server side measures, you have to create an instance of a client side measure in order to collect it.
+Similar server side measures, you have to create an instance of a client side measure in order to collect it.
 
 ![](https://img4.hostingpics.net/pics/562247smmdesigner13.png)
 
-The only differences to a server-side measure it that, at this time it is not possible to execute once a client-side measure. The client-side measure instance has to be scheduled.
+The only differences to a server-side measure is that, at this time it is not possible to execute once a client-side measure. The client-side measure instance has to be scheduled.
 
