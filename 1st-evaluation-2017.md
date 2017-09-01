@@ -40,7 +40,6 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 **Survey**: please fill the [questionnaire for scenario 1](https://goo.gl/forms/WBVZxdsPH5WYpVN82)
 
 **Suggested evaluator roles**: DevOps, software engineer 
-***
 
 **Expected result of the scenario**: MEASURE Platform up and running on evaluator machine
  
@@ -58,7 +57,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer, project manager
 
-**Expected result of the scenario**: First MEASURE Platform dashboard   showing a simple measure and a complex measure  running on evaluator machine (screenshot required to be sent by email)
+**Expected result of the scenario**: First MEASURE Platform dashboard  showing a simple measure and a complex measure  running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire)
  
 **Expected time required to run this scenario**: 1 day
 ***
@@ -81,6 +80,10 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer 
 
+**Expected result of the scenario**: Develop a new measure and deploy it on the MEASURE Platform
+ 
+**Expected time required to run this scenario**: 1 day
+
 ***
 ### Scenario 5. Evaluation of management advantages provided by the MEASURE platform
 
@@ -92,7 +95,7 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 
 **Survey**: please fill the [questionnaire for scenario 5](https://goo.gl/forms/cgZyuBVrUV8N1bxl1)
 
-**Suggested evaluator roles**: project manager, quality engineer
+**Suggested evaluator roles**: project manager, data scientist, quality engineer
 
 ***
 Thank you!
