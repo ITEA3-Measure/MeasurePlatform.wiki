@@ -57,7 +57,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer, project manager
 
-**Expected result of the scenario**: First MEASURE Platform dashboard  showing a simple measure and a complex measure  running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire)
+**Expected result of the scenario**: First MEASURE Platform dashboard  showing a simple measure and a complex measure  running on evaluator machine (please send the screenshot by email or as a link to a shared file or uploaded file in the last two fields of the questionnaire)
  
 **Expected time required to run this scenario**: 1 day
 ***
