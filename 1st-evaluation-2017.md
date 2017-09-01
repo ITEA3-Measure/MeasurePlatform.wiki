@@ -25,7 +25,7 @@ In the last part of the project we will develop also a component for software me
 The evaluation consists of **5 scenarios** which cover the MEASURE tooling available now. 
 
 For each scenario we provide a short description and a link to a survey where you can provide feedback.
-We need this feedback until the end of September. We also suggested evaluator roles for each scenario. We estimate that one scenario should not take more than 1 person-day to evaluate.
+We need this feedback until the end of September. We also suggested evaluator roles for each scenario. 
 
 Additionally, for very specific problems or suggestions, you can directly [create an issue in GitHub](https://github.com/ITEA3-Measure/MeasurePlatform/issues) or write an email to Alessandra Bagnato (alessandra.bagnato@softeam.fr).
 
@@ -57,7 +57,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Suggested evaluator roles**: software engineer, project manager
 
-**Expected result of the scenario**: First MEASURE Platform dashboard  showing a simple measure and a complex measure  running on evaluator machine (please send the screenshot by email or as a link to a shared file or uploaded file in the last two fields of the questionnaire)
+**Expected result of the scenario**: First MEASURE Platform dashboard (aka project) showing a simple measure and a complex measure  running on evaluator machine (please send the screenshot by email or as a link to a shared file or uploaded file in the last two fields of the questionnaire)
  
 **Expected time required to run this scenario**: 1 day
 ***
@@ -82,7 +82,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Expected result of the scenario**: Develop a new measure and deploy it on the MEASURE Platform
  
-**Expected time required to run this scenario**: 1 day
+**Expected time required to run this scenario**: 1 person-day
 
 ***
 ### Scenario 5. Evaluation of management advantages provided by the MEASURE platform
@@ -97,9 +97,9 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 
 **Suggested evaluator roles**: project manager, data scientist, quality engineer
 
-**Expected result of the scenario**:  The final complete MEASURE Platform dashboard showing the measures running on evaluator machine to achieve the objectives of the tasks (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Analysis of the data visualized in the dashboard and analysis of help gathered for end users work crossing the information in the various metrics in his/her dashboard.
+**Expected result of the scenario**:  The final complete MEASURE Platform dashboard (aka project) showing the measures running on evaluator machine to achieve the objectives of the tasks (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide also an analysis of the data visualized in the dashboard and analysis of help gathered for end users work crossing the information in the various metrics in his/her dashboard.
 
-**Expected time required to run this scenario**: 3 day
+**Expected time required to run this scenario**: 2 person-days
 
 ***
 Thank you!
