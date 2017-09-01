@@ -25,7 +25,7 @@ In the last part of the project we will develop also a component for software me
 The evaluation consists of **5 scenarios** which cover the MEASURE tooling available now. 
 
 For each scenario we provide a short description and a link to a survey where you can provide feedback.
-We need this feedback until the end of September. We also suggested evaluator roles for each scenario.
+We need this feedback until the end of September. We also suggested evaluator roles for each scenario. We estimate that one scenario should not take more than 1 person-day to evaluate.
 
 Additionally, for very specific problems or suggestions, you can directly [create an issue in GitHub](https://github.com/ITEA3-Measure/MeasurePlatform/issues) or write an email to Alessandra Bagnato (alessandra.bagnato@softeam.fr).
 
