@@ -62,7 +62,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 ***
 ### Scenario 3. Evaluation of specific measures provided by MEASURE measurement tool providers - to be started on 12th September
 
-**Description**: (available in full on September 12, 2017) In this scenario, you will integrate in the MEASURE platform some specific measures developed inside MEASURE project by different partners (MMT, EMIT, IMT). For this, you will have to install certain tools from the monitoriing and green computing areas.
+**Description**: (available in full on September 12, 2017) In this scenario, you will integrate in the MEASURE platform some specific measures developed inside MEASURE project by different partners (Montimage, ICAM, IMT). For this, you will have to install certain tools from the monitoring and green computing areas (MMT, EMIT).
 
 **Survey**: please fill the [questionnaires for scenario 3] [TODO] - to be provided before 12th September
 
