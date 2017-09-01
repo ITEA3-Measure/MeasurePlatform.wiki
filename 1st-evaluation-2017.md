@@ -18,7 +18,7 @@ In the last part of the project we will develop also a component for software me
 * September 12, 2017: two specific measuring tool (MMT and EMIT) ready for evaluation
 * September 30, 2017: end of evaluation by colleagues from industry
 * October 2-3, 2017: project meeting in Nantes to discuss the results of the evaluation
-* October 2017: writing a project report documenting the first evaluation
+* October 2017: writing a project report documenting the first evaluation (here is a [first draft](https://www.dropbox.com/s/2gywzz2hr1onilv/D5.3-MEASURE-intermediate-evaluation-draft.pdf?dl=0))
 
 ### Evaluation procedure
 
@@ -37,7 +37,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 * [Platform installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation)
 * [Development environment installation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Development-Environment-Installation)
 
-**Survey**: [link to survey for scenario 1](https://goo.gl/forms/WBVZxdsPH5WYpVN82)
+**Survey**: please fill the [questionnaire for scenario 1](https://goo.gl/forms/WBVZxdsPH5WYpVN82)
 
 **Suggested evaluator roles**: DevOps, software engineer 
 ***
@@ -49,7 +49,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 * [Visualise a simple measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Simple-Measure)
 * [Visualise a complex measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Visualise-Complex-Measure)
 
-**Survey**: [link to survey for scenario 2]
+**Survey**: please fill the [questionnaire for scenario 2](https://goo.gl/forms/tiMcw8DjfCO4zx9P2)
 
 **Suggested evaluator roles**: software engineer, project manager
 
@@ -58,7 +58,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Description**: available on September 12, 2017
 
-**Survey**: [link to survey for scenario 3]
+**Survey**: please fill the [questionnaire for scenario 3] [TODO]
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
@@ -69,16 +69,20 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 * [MEASURE Platform architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
 * [Implement a measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
 
-**Survey**: [link to survey for scenario 4]
+**Survey**: please fill the [questionnaire for scenario 4](https://goo.gl/forms/cJsG4gOKYPugjYrk2)
 
 **Suggested evaluator roles**: software engineer 
 
 ***
 ### Scenario 5. Evaluation of management advantages provided by the MEASURE platform
 
-**Description**: This is a business-oriented scenario. We would like to know if you think MEASURE platform has the potential to improve your work. Moreover, it would be great if you could provide some business requirements from your domain that could improve the ROI of the MEASURE platform. Last but not least, your ideas and needs on metrics analytics are also very helpful for our next development iteration.
+**Description**: This is a business-oriented scenario. We would like to know if you think MEASURE platform has the potential to improve your work. 
 
-**Survey**: [link to survey for scenario 5]
+Moreover, it would be great if you could provide some business requirements from your domain that could improve the ROI of the MEASURE platform. 
+
+Last but not least, your ideas and needs on metrics analytics are also very helpful for our next development iteration.
+
+**Survey**: please fill the [questionnaire for scenario 5](https://goo.gl/forms/cgZyuBVrUV8N1bxl1)
 
 **Suggested evaluator roles**: project manager, quality engineer
 
