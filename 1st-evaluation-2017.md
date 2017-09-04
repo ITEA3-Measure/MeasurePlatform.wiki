@@ -62,13 +62,25 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 ***
 ### Scenario 3. Evaluation of specific measures provided by MEASURE measurement tool providers - to be started on 12th September
 
-**Description**: (available in full on September 12, 2017) In this scenario, you will integrate in the MEASURE platform some specific measures developed inside MEASURE project by different partners (Montimage, ICAM, IMT). For this, you will have to install certain tools from the monitoring and green computing areas (MMT, EMIT).
+**Description**: (available in full on September 12, 2017) In this scenario, you will integrate in the MEASURE platform some specific measures developed inside MEASURE project by different partners (Montimage, ICAM, IMT). For this, you may have to install certain tools from the monitoring and green computing areas (MMT, EMIT).
 
-**Survey**: please fill the [questionnaires for scenario 3] [TODO] - to be provided before 12th September
+More precisely, there are three distinct subscenarios to be evaluated, from different domain. Each subscenario has its own description in a wikipage and a separate survey:
+
+* **Subscenario 3.1**: monitoring and security measures
+    * Description - wikipage [todo]
+    * Survey - please fill the [questionnaires for scenario 3.1] [TODO] - to be provided before 12th September
+
+* **Subscenario 3.2**: green measures
+    * Description - wikipage [todo]
+    * Survey - please fill the [questionnaires for scenario 3.2] [TODO] - to be provided before 12th September
+
+* **Subscenario 3.3**: development measures
+    * Description - wikipage [todo]
+    * Survey - please fill the [questionnaires for scenario 3.1] [TODO] - to be provided before 12th September
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
-**Expected result of the scenario**: Install and run MMT and EMIT tools and integrate their provided measures in your installed MEASURE platform.
+**Expected result of the scenario**: Integrate the measures in the three subscenarios in your installed MEASURE platform (this will involve also to install and run MMT and EMIT tools)
  
 **Expected time required to run this scenario**: 2 person-days
 
@@ -100,7 +112,7 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 
 **Suggested evaluator roles**: project manager, data scientist, quality engineer
 
-**Expected result of the scenario**:  The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide an interpretation of the data visualized in the dashboard and what decisions could be made based on this information.
+**Expected result of the scenario**: The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide an interpretation of the data visualized in the dashboard and what decisions could be made based on this information.
 
 **Expected time required to run this scenario**: 2 person-days
 
@@ -108,4 +120,3 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 Thank you!
 
 MEASURE team
-
