@@ -64,7 +64,7 @@ Additionally, for very specific problems or suggestions, you can directly [creat
 
 **Description**: (available in full on September 12, 2017) In this scenario, you will integrate in the MEASURE platform some specific measures developed inside MEASURE project by different partners (Montimage, ICAM, IMT). For this, you may have to install certain tools from the monitoring and green computing areas (MMT, EMIT).
 
-More precisely, there are three distinct subscenarios to be evaluated, from different domain. Each subscenario has its own description in a wikipage and a separate survey:
+More precisely, you will evaluate three distinct subscenarios from different domains. Each subscenario has its own description in a wikipage and a separate survey:
 
 * **Subscenario 3.1**: monitoring and security measures
     * Description - wikipage
