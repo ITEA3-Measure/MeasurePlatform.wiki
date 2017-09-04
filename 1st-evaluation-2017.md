@@ -60,23 +60,23 @@ Additionally, for very specific problems or suggestions, you can directly [creat
  
 **Expected time required to run this scenario**: 1 person-day
 ***
-### Scenario 3. Evaluation of specific measures provided by MEASURE measurement tool providers - to be started on 12th September
+### Scenario 3. Evaluation of specific measures provided by MEASURE partners - to be started on 12th September
 
 **Description**: (available in full on September 12, 2017) In this scenario, you will integrate in the MEASURE platform some specific measures developed inside MEASURE project by different partners (Montimage, ICAM, IMT). For this, you may have to install certain tools from the monitoring and green computing areas (MMT, EMIT).
 
 More precisely, there are three distinct subscenarios to be evaluated, from different domain. Each subscenario has its own description in a wikipage and a separate survey:
 
 * **Subscenario 3.1**: monitoring and security measures
-    * Description - wikipage [todo]
-    * Survey - please fill the [questionnaires for scenario 3.1] [TODO] - to be provided before 12th September
+    * Description - wikipage
+    * Survey - please fill the [questionnaires for scenario 3.1]
 
 * **Subscenario 3.2**: green measures
-    * Description - wikipage [todo]
-    * Survey - please fill the [questionnaires for scenario 3.2] [TODO] - to be provided before 12th September
+    * Description - wikipage 
+    * Survey - please fill the [questionnaires for scenario 3.2] 
 
 * **Subscenario 3.3**: development measures
-    * Description - wikipage [todo]
-    * Survey - please fill the [questionnaires for scenario 3.1] [TODO] - to be provided before 12th September
+    * Description - wikipage
+    * Survey - please fill the [questionnaires for scenario 3.3] 
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
