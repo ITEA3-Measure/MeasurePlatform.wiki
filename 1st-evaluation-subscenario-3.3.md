@@ -1,6 +1,6 @@
 Here are the instructions to perform the evaluation of subscenario 3.3 (some development measures) from the [1st evaluation of MEASURE](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/1st-evaluation-2017). A questionnaire to be filled at the end is also available there.
 
-## Description
+## Descriptions of the measures
 [ClassComplexity](https://github.com/ITEA3-Measure/Measures/wiki/CognitiveComplexity-Measure)
 
 [WeightedClassComplexity](https://github.com/ITEA3-Measure/Measures/wiki/WeightedClassComplexity-measure)
@@ -9,8 +9,9 @@ Here are the instructions to perform the evaluation of subscenario 3.3 (some dev
 
 [MemoryUsage](https://github.com/ITEA3-Measure/Measures/wiki/MemoryUsage-Measure)
 
-## How to perform
+## How to perform the measures
 ### CognitiveComplexity/WeightedClassComplexity
+
 ### CPUusage/MemoryUsage
 
 ### Evaluation
