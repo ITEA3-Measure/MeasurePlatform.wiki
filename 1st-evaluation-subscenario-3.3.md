@@ -2,12 +2,15 @@ Here are the instructions to perform the evaluation of subscenario 3.3 (some dev
 
 ## Description
 [CognitiveComplexity](https://github.com/ITEA3-Measure/Measures/wiki/CognitiveComplexity-Measure)
+
 ajouter weightedCC wiki
+
 [CpuUsage](https://github.com/ITEA3-Measure/Measures/wiki/CpuUsage-Measure)
+
 [MemoryUsage](https://github.com/ITEA3-Measure/Measures/wiki/MemoryUsage-Measure)
 
 ## How to perform
-###CognitiveComplexity/WeightedClassComplexity
-###CPUusage/MemoryUsage
+### CognitiveComplexity/WeightedClassComplexity
+### CPUusage/MemoryUsage
 
-##Questionnaire
+### Questionnaire
