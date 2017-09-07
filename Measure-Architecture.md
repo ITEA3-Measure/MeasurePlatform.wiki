@@ -11,10 +11,10 @@ The Measure Platform architecture is organised around three main deployment unit
 
 **Measurement database**:  We estimate that a platform in production condition will have to be able to process and save several millions of measurements each day.
 
-**Measure front**: This component contains measurement tools on the client side which collect data. An executable measure provides a way to collect data in the physical world. A measure can be executed on the platform side and collects physically this data through an existing measure tool. A measure can also be directly executed on client side (a computer close to the measured element) through a Platform Agent.
+**Measure front**: This component contains measurement tools on the client side which collect data. An executable measure provides a way to collect data in the physical world. A measure can be executed on the platform side and collects physically this data through an existing measure tool. A measure can also be directly executed on client side (a machine close to the measured element) through a Platform Agent.
 
 ### Technical architecture
-The implementation of the decision-making component is based on a technological stack composed of AngularJS and Bootstrap as frontend, Spring Boot and an SQL data base as backend. The representation of measures themselves is provided by Kibana, a graphical framework that allows the representation as complex charts of the data extracted from an Elasticsearch database.
+The implementation of the decision-making component is based on a technological stack composed of AngularJS and Bootstrap as frontend, Spring Boot and an SQL database as backend. The representation of measures themselves is provided by Kibana, a graphical framework that allows the representation as complex charts of the data extracted from an Elasticsearch database.
 
 ![Measure Platform Architecture](https://img4.hostingpics.net/pics/368648measurearchi2.png)
 
