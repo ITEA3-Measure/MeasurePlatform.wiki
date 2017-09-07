@@ -17,11 +17,11 @@ An SMM Measure is a zip file containing :
 * a **lib folder** : Java libraries unsed by the measure implementation
 * a **MetaData.xml file** : Metadata related to the measure 
 
-In the following sections, we will see how to produce these different artefacts. Please note that if you choose to use Modelio to implement your measures the MetaData.xml file will be automaticly generated from the measure specification model.
+In the following wikipages, we will see how to produce these different artefacts. Please note that if you choose to use Modelio to implement your measures the MetaData.xml file will be automaticly generated from the measure specification model.
 
 * [Measure Implementation using Modelio Modeling tool](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation-Modelio)
     * [Measure Specification with Modelio](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Specification)
-    * [Measure-Implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
+    * [Measure Implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Implementation)
     * [Measure Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Packaging)
 * [Manual Measure Implementation and Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Manual-Measure-Implementation)
 
