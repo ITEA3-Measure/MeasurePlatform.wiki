@@ -1,15 +1,15 @@
-Even if we recommend to use Modelio and his extension dedicated to SMM Modeling, you still have the ability to implement and package manually yours measures.
+Even if we recommend to use Modelio and his extension dedicated to SMM modeling, you still have the possibility to implement and package manually your measures.
 
-An SMM Measure is composed of several artefactes : The **java implementation** of the measure as a Jar file ,a **lib folder**  containing the Java libraries unsed by the measure implementation and a **MeasureMetaData.xml file** containing meta-datas related to the measure. In order to implement the measure you will have to provide this three artefactes.
+An SMM Measure is composed of several artefactes: The **java implementation** of the measure as a jar file, a **lib folder**  containing the Java libraries used by the measure implementation and a **MeasureMetaData.xml file** containing meta-data related to the measure. In order to implement the measure you will have to provide these three artefactes.
 
-# Java Implementation packaged as jar file
+# Java implementation packaged as jar file
 
 ### Java Measure Project Template
 
-* Create Manualy a new Java Project
-You can create manualy a new Standard Java 8 project to implement your measure.To implement a valide measure you will have to integrate the 0.2.08 version of SMMMeasureApi library in your project (https://github.com/ITEA3-Measure/SMMMeasureApi)
+* Create Manually a new Java Project
+You can create manually a new Standard Java 8 project to implement your measure. To implement a valid measure you will have to integrate the 0.2.08 version of SMMMeasureApi library in your project (https://github.com/ITEA3-Measure/SMMMeasureApi)
 
-The library is also available as Maven dependency :
+The library is also available as a Maven dependency:
 ```xml
 <repositories>
   <repository>
@@ -25,21 +25,21 @@ The library is also available as Maven dependency :
   </dependency>	
 </dependencies>
 ```
-* Use an Existing project Template
-To start the implementation of a new measure, you can start form a maven project template available at this adress : https://github.com/ITEA3-Measure/Measures/tree/master/TemplateMeasure
+* Use an existing project template
+To start the implementation of a new measure, you can start form a Maven project template available at this address: https://github.com/ITEA3-Measure/Measures/tree/master/TemplateMeasure
 
-### Implement the Measure
+### Implement the measure
 
-To implement the measure,you will have the complite the DirectMeasureImpl / DerivedMeasureImpl java class generated from Modelio project.
+To implement the measure, you will have the complete the DirectMeasureImpl / DerivedMeasureImpl Java class generated from the Modelio project.
 
 * [Direct Measure](https://github.com/ITEA3-Measure/SMMMeasureApi/wiki/Direct-Measure)
 * [Derived Measure](https://github.com/ITEA3-Measure/SMMMeasureApi/wiki/Derived-Measure)
 * [Measurements](https://github.com/ITEA3-Measure/SMMMeasureApi/wiki/Measurements)
 * [Measure Properties](https://github.com/ITEA3-Measure/SMMMeasureApi/wiki/Measure-Properties)
 
-### Build the Measure
+### Build the measure
 
-Measures implementation are integrated as a Jar file
+the implementation of a measure is integrated as a jar file.
 
 
 # Meta Data File
