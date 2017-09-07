@@ -104,7 +104,7 @@ More precisely, you will evaluate three distinct subscenarios from different dom
 
 **Description**: This is a business-oriented scenario. We would like to know if you think MEASURE platform has the potential to improve your work as a project manager and decision maker.
 
-Moreover, it would be great if you could provide some business requirements from your domain that could improve the ROI of the MEASURE platform. 
+Moreover, it would be great if you could provide some business requirements from your domain that could improve the ROI of the MEASURE platform.
 
 Last but not least, your ideas and needs on metrics analytics are also very helpful for our next development iteration.
 
@@ -112,7 +112,7 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 
 **Suggested evaluator roles**: project manager, data scientist, quality engineer
 
-**Expected result of the scenario**: The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide an interpretation of the data visualized in the dashboard and what decisions could be made based on this information.
+**Expected result of the scenario**: The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide an interpretation of the data visualized in the dashboard and what decisions could be made based on this information and relate them to the feedback provided in the questionnaire.
 
 **Expected time required to run this scenario**: 1-2 person-days
 
