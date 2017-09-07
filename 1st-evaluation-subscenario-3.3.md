@@ -16,10 +16,16 @@ To perform WCC, it is needed to execute at least one time the CC measure.
 * URL : The link of the SVN repository of the java project 
 * LOGIN : The login of the SVN repository
 * PASSWORD : The password associated to the login
-1.
+2. launch the measure
 
-### CPUusage/MemoryUsage
-
-
+if you don't have SVN repository, you can use the Measure SVN. 
+### CPUusage & MemoryUsage
+To perform the (JVM)CpuUsage and (JVM)MemoryUsage it is necessary to launch them through an Agent. 
+1. see how to [deploy an agent](https://github.com/ITEA3-Measure/MeasureAgent/wiki/Quick-Starte-Guide)
+2. insert in the measure directory a directory containing : 
+* the jar file
+* the MeasureMetadata.xml file
+* the directory containing the library of the measure
+3. launch the agent 
 ### Evaluation
 [Evaluation link](https://docs.google.com/forms/d/13wngK8QV9W7TeqkKSt78N5icFxSSUD1ZiWwPyz5h5Mo/edit)
