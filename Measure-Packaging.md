@@ -1,4 +1,4 @@
-An SMM measure is a zip file containing :
+An SMM measure is a zip file containing:
 * a **jar file**: The Java implementation of the measure 
 * a **lib folder**:  Java libraries used by the measure implementation
 * a **MetaData.xml file**: Metadata related to the measure 
