@@ -72,11 +72,11 @@ More precisely, you will evaluate three distinct subscenarios from different dom
 
 * **Subscenario 3.2**: green measures
     * Description - wikipage 
-    * Survey - please fill the [questionnaire for scenario 3.2] 
+    * Survey - please fill the [questionnaire for scenario 3.2]
 
 * **Subscenario 3.3**: development measures
-    * Description - wikipage
-    * Survey - please fill the [questionnaire for scenario 3.3] 
+    * Description - [wikipage](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/1st-evaluation-subscenario-3.3)
+    * Survey - please fill the [questionnaire for scenario 3.3](https://goo.gl/forms/Ip5D42cXJ9Hp8zYw1)
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
@@ -91,7 +91,7 @@ More precisely, you will evaluate three distinct subscenarios from different dom
 * [MEASURE Platform architecture](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Measure-Architecture)
 * [Implement a measure](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Implement-Measure)
 
-**Survey**: please fill the [questionnaire for scenario 4] - available on 8th of September
+**Survey**: please fill the [questionnaire for scenario 4](https://goo.gl/forms/eEbtUaQjVRdAI2jQ2)
 
 **Suggested evaluator roles**: software engineer 
 
@@ -108,7 +108,7 @@ Moreover, it would be great if you could provide some business requirements from
 
 Last but not least, your ideas and needs on metrics analytics are also very helpful for our next development iteration.
 
-**Survey**: please fill the [questionnaire for scenario 5] - available on 8th of September
+**Survey**: please fill the [questionnaire for scenario 5](https://goo.gl/forms/e0Q3HcktjJsOhIzT2)
 
 **Suggested evaluator roles**: project manager, data scientist, quality engineer
 
