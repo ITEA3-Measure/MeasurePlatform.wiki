@@ -68,15 +68,15 @@ More precisely, you will evaluate three distinct subscenarios from different dom
 
 * **Subscenario 3.1**: monitoring and security measures
     * Description - wikipage
-    * Survey - please fill the [questionnaires for scenario 3.1]
+    * Survey - please fill the [questionnaire for scenario 3.1]
 
 * **Subscenario 3.2**: green measures
     * Description - wikipage 
-    * Survey - please fill the [questionnaires for scenario 3.2] 
+    * Survey - please fill the [questionnaire for scenario 3.2] 
 
 * **Subscenario 3.3**: development measures
     * Description - wikipage
-    * Survey - please fill the [questionnaires for scenario 3.3] 
+    * Survey - please fill the [questionnaire for scenario 3.3] 
 
 **Suggested evaluator roles**: software engineer, DevOps 
 
@@ -114,7 +114,7 @@ Last but not least, your ideas and needs on metrics analytics are also very help
 
 **Expected result of the scenario**: The final complete MEASURE Platform project dashboard showing the measures running on evaluator machine (please send the screenshot by email or as a link to a shared file in the last field of the questionnaire). Please provide an interpretation of the data visualized in the dashboard and what decisions could be made based on this information.
 
-**Expected time required to run this scenario**: 2 person-days
+**Expected time required to run this scenario**: 1-2 person-days
 
 ***
 Thank you!
