@@ -13,6 +13,6 @@ To package the measure using Modelio, you have to:
 <img src="https://img4.hostingpics.net/pics/686279smmdesigner9.png" width="500"/>
 
 
-* You will find your workspace information in `project perspective` to locate your project.
+* You will find your workspace information, such as locating your workspace directory in `project perspective` [highlighted icon].
 
 <img src="https://img11.hostingpics.net/pics/582559workspace.png" width="500"/>
