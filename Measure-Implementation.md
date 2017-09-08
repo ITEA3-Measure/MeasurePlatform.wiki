@@ -7,10 +7,10 @@ SMM Measures are implemented in Java. The implementation appears as a jar file w
 # Generate a Maven Project from Measure Specification
 It is possible to generate a Maven implementation project directly fram a measure specification in the Modelio project. To generate an implementation project :  
 
-1. Select your measure in the Model Explorer [1]
-1. Go to the menu Configuration -> Modules... It will open the Project configuration with the Modules tab selected. Select `Java Designer by ModelioSoft` , go to its parmeters `Directories -> Sub path for Java Components` and empty the value of this parameter.
+Go to the menu Configuration -> Modules... It will open the Project configuration with the Modules tab selected. Select `Java Designer by ModelioSoft` , go to its parmeters `Directories -> Sub path for Java Components` and empty the value of this parameter.
 <img src="https://img11.hostingpics.net/pics/300059ProjectConfigurationBlank.png" width="500"/>
 
+1. Select your measure in the Model Explorer [1]
 1. Generate the project [2]: Right-click -> SMM Designer -> Generate Measure.
 1. The Java implementation project has been generated on the project space of the Modelio project.
 
