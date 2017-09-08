@@ -30,7 +30,9 @@ Steps:
 A module has to be installed in the Modelio Module Catalogue and after that, deployed on your project.
 
 * To deploy a module, go to the tool menu `Configuration -> Modules catalog`...
+* Add the SMM-Designer module with `Add a module to the catalog...`
 The Modules catalog shows the list of modules available in your Modelio configuration, which can be used in your projects. 
+
 
 ![Modelio2](https://www.modelio.org/images/stories/getting_started_35/modules-catalog.jpg)
 
@@ -48,7 +50,7 @@ The modules can be configured/added/removed from the Project configuration tool.
 Steps:
 
     1. Click to expand the Modules catalog
-    2. In the Modules catalog, select the module you want to install
+    2. In the Modules catalog, select the module you want to install, For instance - SMM module for Measure project.
     3. Click to install the module in the project
 
 ***
