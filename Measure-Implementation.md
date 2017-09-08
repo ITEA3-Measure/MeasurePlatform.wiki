@@ -72,7 +72,7 @@ The MeasureMetadata.xml file has bean generated from the measure specification m
 
 ## Implement the measure
 
-To implement the measure, you will have the complete the DirectMeasureImpl / DerivedMeasureImpl Java class generated from Modelio project. 
+To implement the measure, you will have to complete the DirectMeasureImpl / DerivedMeasureImpl Java class generated from Modelio project. 
 
 * [Direct Measure](https://github.com/ITEA3-Measure/SMMMeasureApi/wiki/Direct-Measure)
 * [Derived Measure](https://github.com/ITEA3-Measure/SMMMeasureApi/wiki/Derived-Measure)
