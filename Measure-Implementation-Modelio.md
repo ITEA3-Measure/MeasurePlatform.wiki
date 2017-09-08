@@ -10,7 +10,7 @@ The SMMLibrary Module is an extension for Modelio 3.4 tool, which allows to mode
 
 1. **Download the Modelio Open Source 3.4.1**: https://www.modelio.org/downloads/download-modelio.html OR 
      Direct link to 3.4.1 : https://sourceforge.net/projects/modeliouml/files/3.4.1/
-1. **Download the last SMMDesigner Module**: https://github.com/ITEA3-Measure/SMM-Designer/releases/tag/0.3.00
+1. **Download the last SMMDesigner Module**: https://github.com/ITEA3-Measure/SMM-Designer/releases/tag/0.3.00 Download file   > SMM_0.3.00.jmdac
 1. **Start Modelio and create a new Project**.
 
 First you have to start Modelio by double-clicking on the Modelio shortcut.
