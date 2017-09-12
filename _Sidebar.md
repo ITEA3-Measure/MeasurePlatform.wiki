@@ -8,7 +8,7 @@ User Documentation
 * Measure Management
   * Deploy a Measure
   * [Deploy a Client Side Measure (Agent)](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Client-Side-Measure)
-  * Instanciate and Execute a Measure
+  * Instantiate and Execute a Measure
 * Measure Visualisation
   * Create a Project
   * Manage Project Phases
