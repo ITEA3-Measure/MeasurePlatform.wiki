@@ -21,7 +21,7 @@ measure.agent.name= MyAgent
 ```
 
 # Build Agent
-You can also build the agent directly form GitHub sources with Maven.
+You can also build the agent directly from GitHub sources with Maven.
 
 ```
 > mkdir ./measure-agent
