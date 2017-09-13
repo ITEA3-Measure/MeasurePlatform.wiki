@@ -68,7 +68,7 @@ More precisely, you will evaluate three distinct subscenarios from different dom
 
 * **Subscenario 3.1**: monitoring and security measures
     * [Description ](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/MMT-metrics-evaluation)
-    * Survey - please fill the [questionnaire for scenario 3.1](https://docs.google.com/forms/d/1k9ietF50uo20S-SyiwVekXS2hEiIZYZKOdxiT_c-gNI/prefill)
+    * Survey - please fill the [questionnaire for scenario 3.1](https://docs.google.com/forms/d/e/1FAIpQLSc6zXNqVJk38QFgEJFpLCl87RuCyRvp9L2QyZ5rEan-66hPdQ/viewform?c=0&w=1)
 
 * **Subscenario 3.2**: green measures
     * Description - wikipage 
