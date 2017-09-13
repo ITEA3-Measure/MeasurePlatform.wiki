@@ -1,3 +1,4 @@
+Please check evaluation material provided in the MEASURE SVN under \Workpackages\WP5\D5.3\Evaluation material for MMT
 
 # MMT description
 MMT stands for Montimage Monitoring Tool. It is a network monitoring solution based on Deep Packet Inspection (DPI) technology. MMT combines 
@@ -19,4 +20,7 @@ For this scenario, MMT will support the following list of metrics
 * Parallel Sessions
 * Number of Detected Security Incidents
 * Number of Detected Anomalies
+
+# Evaluating MMT
+## Scenario 1: You are a test
 
