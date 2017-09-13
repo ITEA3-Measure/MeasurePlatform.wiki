@@ -4,7 +4,7 @@ Please check evaluation material provided in the MEASURE SVN under \Workpackages
 MMT stands for Montimage Monitoring Tool. It is a network monitoring solution based on Deep Packet Inspection (DPI) technology. MMT combines 
 * data capture, filtering and storage,
 * events extraction and statistics collection, and,
-*traffic analysis and reporting providing, network, application and user level visibility.  
+* traffic analysis and reporting providing, network, application and user level visibility.  
 
 Through its real-time and historical views, MMT facilitates network performance monitoring and operation troubleshooting. With its advanced rules engine, MMT can correlate network and application events in order to detect performance, operational, and security incidents. An easy-to use customizable graphical user interface makes MMT suitable for different user needs.
 In the context of MEASURE, MMT tool can support several metrics that can be collected during the software operation phase. Extension of this tool is planned to cover more metrics during the project.
