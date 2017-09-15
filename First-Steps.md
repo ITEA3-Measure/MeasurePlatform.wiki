@@ -18,7 +18,7 @@ You should change the password of this account as soon as possible after platfor
 In **Measure > Measure Catalogue** menu:
 1. Open the Measure Catalogue page
 1. Click on the Measure deployment button
-1. Select the Measure to upload. You can for example use the **RandomGenerator** toy measure available at this url: https://github.com/ITEA3-Measure/Measures/blob/master/Examples/RandomGenerator/RandomGenerator.zip
+1. Select the Measure to upload. You can for example use the **RandomGenerator** toy measure available at this url: https://github.com/ITEA3-Measure/Measures/blob/master/_Examples/RandomGenerator/RandomGenerator.zip
 1. Upload the Measure.
 
 ![uploadmeasure1.png](https://img4.hostingpics.net/pics/140315uploadmeasure1.png)
