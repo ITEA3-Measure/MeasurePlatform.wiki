@@ -33,7 +33,7 @@ To be able to install MMT, please download the MMT debian packages from  www.mon
 Please follow the instructions provided in the MMT_Manual.pdf.
 If you don't want to install MMT (because of your restricted ressouces), we prinstalled MMT for you:
 * in a virtual machine provided in the same package: www.montimage.com/resources/downloads/measure/20170901_MMT_MEASURE.zip
-* in an amazon VM available using this link: 52.208.72.84:8088 (for the operator) 52.208.72.84:27017 (for mongodb). If you would like to use this machine, please do not hesitate to send us your IP address to allow you access to the Amazon VM.
+* in an amazon VM available using this link: 52.208.72.84:8088 (for the operator - login: admin , pass: mmt2nm) 52.208.72.84:27017 (for mongodb). If you would like to use this machine, please do not hesitate to send us your IP address to allow you access to the Amazon VM.
 
 ## Running the MMT metrics on the MEASURE platform
 The MMT metrics are already available on https://github.com/ITEA3-Measure/Measures. All the metrics name related to MMT begin with MMTxxx.
