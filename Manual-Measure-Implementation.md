@@ -1,6 +1,10 @@
 Even if we recommend to use Modelio and his extension dedicated to SMM modeling, you still have the possibility to implement and package manually your measures.
 
-An SMM Measure is composed of several artefactes: The **java implementation** of the measure as a jar file, a **lib folder**  containing the Java libraries used by the measure implementation and a **MeasureMetaData.xml file** containing meta-data related to the measure. In order to implement the measure you will have to provide these three artefactes.
+An SMM Measure is composed of several artefactes: The **java implementation** of the measure as a jar file, a **lib folder**  containing the Java libraries used by the measure implementation and a **MeasureMetaData.xml file** containing meta-data related to the measure.In order to implement the measure you will have to provide these three artefactes. 
+
+This files as to be packaged as a zip file.
+
+
 
 # Java implementation packaged as jar file
 
