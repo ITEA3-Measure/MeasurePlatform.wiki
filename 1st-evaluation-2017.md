@@ -72,7 +72,7 @@ More precisely, you will evaluate three distinct subscenarios from different dom
 
 * **Subscenario 3.2**: green measures
     * [Description](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/1st-evaluation-subscenario-3.2)
-    * Survey - please fill the [questionnaire for scenario 3.2](https://drive.google.com/open?id=11xTVReiR9H6YEtxJba2OYCYSet6DSUjIcO1SgCdkvos)
+    * Survey - please fill the [questionnaire for scenario 3.2](https://docs.google.com/forms/d/e/1FAIpQLSfsIGlzbnzVMnlf6FQD2E_HCQrCapuNXruwZz-BA2vPs4iSWQ/viewform?usp=sf_link)
 
 * **Subscenario 3.3**: development measures
     * Description - [wikipage](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/1st-evaluation-subscenario-3.3)
