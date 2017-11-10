@@ -30,7 +30,7 @@ The library is also available as a Maven dependency:
 </dependencies>
 ```
 * Use an existing project template
-To start the implementation of a new measure, you can start form a Maven project template available at this address: https://github.com/ITEA3-Measure/Measures/tree/master/TemplateMeasure
+To start the implementation of a new measure, you can start form a Maven project template available at this address: https://github.com/ITEA3-Measure/Measures/tree/master/_Examples/TemplateMeasure
 
 ### Implement the measure
 
