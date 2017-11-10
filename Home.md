@@ -31,5 +31,6 @@
 
       * [Manual Measure Implementation and Packaging](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Manual-Measure-Implementation)
       * [GitHubMonitoring Measure: A complete example of measure implementation](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/GitHubMonitoring-Measure)
+   *  [Migration of Measure (SMMMeasureAPI Version  < 0.3.00 to 0.6.00 ) ](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Migrate-Measure0.6.00)
 
 
