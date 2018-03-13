@@ -45,9 +45,45 @@ Optional small view which can be integrated to projects dashboards in order to p
 
 ### Registration Service
 
+<table>
+<tr><td>Register Analysis Tool </td><td>PUT</td> <td> /api/analysis/register</td></tr>
+<tr><td colspan="3">Register an analysis tool to the measure platform.</td></tr>
+</table>
+
+**Input Parameters :**
+
+```json
+{
+  "configurationURL": "string",
+  "description": "string",
+  "name": "string"
+}
+```
+
+Java Implementation :
 
 ```java
-public
+
+public class AnalysisService {
+        private String name;
+	private String description;
+	private String configurationURL;
+
+	public AnalysisService(){
+
+	}
+	... get and set
+}
+....
+public void registerAnalysisTool(AnalysisService service){
+	RestTemplate restTemplate = new RestTemplate();	
+	try {
+		restTemplate.put(serverURL +"/api/analysis/register",service);
+	} catch (Exception e) {
+		e.printStackTrace();
+		return;
+	}
+}
 ```
 
 
