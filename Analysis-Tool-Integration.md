@@ -21,16 +21,26 @@ If the analysis tool require a way to provide some configuration interface which
 
 Each of this view are defined on platform side by a specific url. For project specific views, this url are different for each projects.
 
-### Project Speicifc  Configuraiton Page
+### Project Specific Configuraiton Page
 Consfiguration page which are specific for each project. 
 
-### Project Speicifc Main View 
+### Project Specific Main View 
 Main view of the analysis tool which are specific for each project. 
 
 ### Dashboard Card
 Optional small view which can be integrated to projects dashboards in order to provide some key informations to project manages relate to the service provided by the analysis tool.
 
 ## Integration Life Cycle
+
+
+* **Registration**: At startup of the Analysis Tool, it must register itself to the platform using the Registration service.This would allow the project to activate the analysis tools.
+
+* **Wait for Notifications**: the Analysis Tool must listen to notifications from the plateform in order to know when a project request the usage of the analysis tool. The notification (Alert) system is based on pooling system. The Analysys tool pool the platform periodicly usign the alert service to recived notifications.
+
+* **Configure Analysis**: When a project activate an analysis tool, the analysis tool must configure it for the project and provide URLS for the Project Specific Configuration Page, the Project Main View a optionaly the dashboard cards.
+
+* **Analyse the Project** : When configured, the analysis tool can start is analysis work for the specific project. In order to perform this work, the analysis tool can explore the project configuration using the various services provided by the Measure platform. It can also configure new Alerts to recived notification when the project configuration changed 
+
 [[https://s13.postimg.org/7g3mekgt3/Analysis_Tool_Life_Cycle.png]]
 
 ### Registration Service
