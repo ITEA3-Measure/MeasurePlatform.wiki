@@ -1,7 +1,59 @@
-## Aalysis Tool Integration Overview
+## Analysis Service Integration Overview
 
-Analysis Tools Integration
+The Measure Platform allow to **Deploy**, **Configure**, **Collect**, **Store**, **Combine**, and **Display** measures and metrics in relation with software developement process.
+
+Services provided by the metric platform are completed by the **Analysis Tools**, a set of external services which work on the historized measures values in order to provide advance and valuable analysis function to the platform. 
+
+In order to support a large set of analyses services and do not limite to it a specific technology,the Analysis Tools are extrenal process. Although external, we wanted a deep integration between the platform and the analysis  tools.We solved this issue in the following way : 
+* The Measure platform provide a REST API which allow analysis tool to register it on the platform, to recivde notification from the platform and access to informations related to project defined and measure collected by the platform.
+* On her side , the analysis tool provide some web pages which will be embedded into the platform web application.
+
 [[https://s13.postimg.org/ts1f7y87b/nalysis_Tool_Integratin_Overview.png]]
-<img src="https://s13.postimg.org/ts1f7y87b/nalysis_Tool_Integratin_Overview.png"  height="600" width="800">
 
+This Measure platform is organised by Projects. It must be the same for analysis tools that can be deployed or not in each projects. When a project decide to activate an analysis tool, the tools have to provide specific analysis services to the project scoped by the project configuration.
+
+
+## Embedded View
+In order to integrate deeply the analysis tool to the Measure Platform, the analysis tools has to provide some web pages which will be embedded to the platform web application.
+
+### Global Configuraiton Page (optional)
+If the analysis tool require a way to provide some configuration interface which will be shared by all project, it can provide a globalconfiguration web page.
+
+Each of this view are defined on platform side by a specific url. For project specific views, this url are different for each projects.
+
+### Project Speicifc  Configuraiton Page
+Consfiguration page which are specific for each project. 
+
+### Project Speicifc Main View 
+Main view of the analysis tool which are specific for each project. 
+
+### Dashboard Card
+Optional small view which can be integrated to projects dashboards in order to provide some key informations to project manages relate to the service provided by the analysis tool.
+
+## Integration Life Cycle
 [[https://s13.postimg.org/7g3mekgt3/Analysis_Tool_Life_Cycle.png]]
+
+### Registration Service
+
+
+```java
+public
+```
+
+
+
+### Alert Service
+
+#### Retrive Platform Alerts
+
+```java
+public
+```
+
+
+#### Suscribe to new Alerts
+
+### Configuration Service
+
+
+## Platform Querying Services
