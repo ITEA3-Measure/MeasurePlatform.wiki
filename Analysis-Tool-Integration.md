@@ -60,7 +60,8 @@ Optional small view which can be integrated to projects dashboards in order to p
 }
 ```
 
-Java Implementation :
+
+**Java Client Implementation :**
 
 ```java
 
@@ -101,9 +102,7 @@ Notification related to analysis tool activation and deactivation are automatica
 <tr><td colspan="3">Retrive Alerts form the platform for a specific analysis tool</td></tr>
 </table>
 
-Output Data : 
-
-**Input Parameters :**
+**Output Data :**
 
 ```json
 {
@@ -124,7 +123,7 @@ Output Data :
 ```
 
 
-
+**Java Client Implementation : **
 ```java
 
 public class AlertReport {
@@ -168,10 +167,13 @@ public AlertReport getAlerts(String analysisTool){
 	
 ```
 
-
-#### Suscribe to new Alerts
-
 ### Configuration Service
+
+<table>
+<tr><td>Configure  the Platform Analysis</td><td>PUT</td> <td> /api/analysis/alert/list/{AnalysisToolName}</td></tr>
+<tr> <td>AnalysisToolName</td><td colspan="2">Name of the analysis tool</td></tr>
+<tr><td colspan="3">Retrive Alerts form the platform for a specific analysis tool</td></tr>
+</table>
 
 
 ## Platform Querying Services
