@@ -89,8 +89,17 @@ public void registerAnalysisTool(AnalysisService service){
 
 
 ### Alert Service
+The Measure Platform alert System is based on an pooling system. The analysis tool must pull periodicly the Measure platform to recived all new notification arrvived between the last pool and now. 
+
+Notification related to analysis tool activation and deactivation are automatically configure by the platform when a new Analysis tool register itself to the platform.The analysis tool cans sucribe to others kind of notification usign the Alert REST API.
 
 #### Retrive Platform Alerts
+
+<table>
+<tr><td>Pool Platform for Notification </td><td>PUT</td> <td> /api/analysis/alert/list/{AnalysisToolName}</td></tr>
+<tr> <td>AnalysisToolName</td><td colspan="2">Name of the analysis tool</td></tr>
+<tr><td colspan="3">Retrive Alerts form the platform for a specific analysis tool</td></tr>
+</table>
 
 ```java
 public
