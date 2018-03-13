@@ -50,7 +50,7 @@ Optional small view which can be integrated to projects dashboards in order to p
 <tr><td colspan="3">Register an analysis tool to the measure platform.</td></tr>
 </table>
 
-**Input Parameters :**
+**Input Data:**
 
 ```json
 {
@@ -72,7 +72,7 @@ public class AnalysisService {
 	public AnalysisService(){
 
 	}
-	... get and set
+	c
 }
 ....
 public void registerAnalysisTool(AnalysisService service){
@@ -101,8 +101,71 @@ Notification related to analysis tool activation and deactivation are automatica
 <tr><td colspan="3">Retrive Alerts form the platform for a specific analysis tool</td></tr>
 </table>
 
+Output Data : 
+
+**Input Parameters :**
+
+```json
+{
+  "alerts": [
+    {
+      "alertType": "string",
+      "projectId": 0,
+      "properties": [
+        {
+          "property": "string",
+          "value": "string"
+        }
+      ]
+    }
+  ],
+  "from": "2018-03-13T12:16:33.164Z"
+}
+```
+
+
+
 ```java
-public
+
+public class AlertReport {
+	private Date from;
+	private List<AlertData> alerts = new ArrayList<>();
+	
+	public AlertReport(){
+	}
+      ... get and set
+}
+
+public class AlertData {
+	private String alertType;
+	private Long projectId;
+	private List<AlertProperty> properties = new ArrayList<>();
+
+	public AlertData() {
+	}
+      ... get and set
+}
+
+public class AlertProperty {
+
+	private String property;
+	private String value;
+
+	public AlertProperty(){
+	}
+      ... get and set
+}
+
+public AlertReport getAlerts(String analysisTool){
+	RestTemplate restTemplate = new RestTemplate();	
+	try {
+		return restTemplate.getForObject(serverURL +"api/analysis/alert/list/?id="+analysisTool,AlertReport.class);
+	} catch (Exception e) {
+		e.printStackTrace();
+	}		
+	return null;
+}
+	
 ```
 
 
