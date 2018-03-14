@@ -71,9 +71,8 @@ public class AnalysisService {
 	private String configurationURL;
 
 	public AnalysisService(){
-
 	}
-	c
+	... get and set
 }
 ....
 public void registerAnalysisTool(AnalysisService service){
@@ -94,10 +93,26 @@ The Measure Platform alert System is based on an pooling system. The analysis to
 
 Notification related to analysis tool activation and deactivation are automatically configure by the platform when a new Analysis tool register itself to the platform.The analysis tool cans sucribe to others kind of notification usign the Alert REST API.
 
+List of Alert Type : 
+
+<table>
+
+<tr><td><b>Alert Type</b></td><b>Description</b><td></td><td><b>Properties</b></td></tr>
+<tr><td>ANALYSIS_ENABLE</td>A Project send an activation request for the Analysis Tool. It's not required for analysis tool to suscribe to this alert, the suscribtion is automatique.<td></td><td>ANALYSISID : Id which allo to identify the instance of analysis associated with this request on platform side</td></tr>
+<tr><td>ANALYSIS_DESABLE</td>A Project indicate that the analysys service is not required anymore. It's not required for analysis tool to suscribe to this alert, the suscribtion is automatique.<td></td><td><b>Properties</b</td></tr>
+<tr><td>MEASURE_ADDED</td><td>A new Measure  is added the the project</td><td>MEASUREID : Id of the Measure</td></tr>
+<tr><td>MEASURE_REMOVED</td><td>A Measure is removed form the project</td><td>MEASUREID : Id of the Measure</td></tr>
+<tr><td>MEASURE_SCHEDULED</td><td>A Measure is not collected periodicly for the project</td><td>MEASUREID : Id of the Measure</td></tr>
+<tr><td>MEASURE_UNSCHEDULED</td><td>A Measure is not collected anymore by the project</td><td>MEASUREID : Id of the Measure</td></tr>
+
+</table>
+
+
+
 #### Retrive Platform Alerts
 
 <table>
-<tr><td>Pool Platform for Notification </td><td>PUT</td> <td> /api/analysis/alert/list/{AnalysisToolName}</td></tr>
+<tr><td>Pool Platform for Notification </td><td>GET</td> <td> /api/analysis/alert/list/{AnalysisToolName}</td></tr>
 <tr> <td>AnalysisToolName</td><td colspan="2">Name of the analysis tool</td></tr>
 <tr><td colspan="3">Retrive Alerts form the platform for a specific analysis tool</td></tr>
 </table>
@@ -174,7 +189,6 @@ public AlertReport getAlerts(String analysisTool){
 
 <table>
 <tr><td>Configure the Platform Analysis</td><td>PUT</td> <td>/api/analysis/configure</td></tr>
-<tr> <td>AnalysisToolName</td><td colspan="2">Name of the analysis tool</td></tr>
 <tr><td colspan="3">Configure the Analysis Tool ot Platform level for a specific project. This configuration consists to define URL of ebedev visulation provided by the analysis tool for the project?</td></tr>
 </table>
 
@@ -289,3 +303,9 @@ public void configureAnalysisTool(AnalysisConfiguration service){
 
 
 ## Platform Querying Services
+
+The platform provide several others services which can be used by the analysis tool to retive platform and project configurations data, informations related to measures and measurements and more...
+
+The list of available services can be consulted via swagger directly on deployed measure platform. To access to this specification : 
+* You must be connected as Administrator tho the platform
+* The complete API specification is available on Administration > API menu
