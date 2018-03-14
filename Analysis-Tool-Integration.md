@@ -16,18 +16,18 @@ This Measure platform is organised by Projects. It must be the same for analysis
 ## Embedded View
 In order to integrate deeply the analysis tool to the Measure Platform, the analysis tools has to provide some web pages which will be embedded to the platform web application.
 
-### Global Configuraiton Page (optional)
+#### Global Configuraiton Page (optional)
 If the analysis tool require a way to provide some configuration interface which will be shared by all project, it can provide a globalconfiguration web page.
 
 Each of this view are defined on platform side by a specific url. For project specific views, this url are different for each projects.
 
-### Project Specific Configuraiton Page
+#### Project Specific Configuraiton Page
 Consfiguration page which are specific for each project. 
 
-### Project Specific Main View 
+#### Project Specific Main View 
 Main view of the analysis tool which are specific for each project. 
 
-### Dashboard Card
+#### Dashboard Card
 Optional small view which can be integrated to projects dashboards in order to provide some key informations to project manages relate to the service provided by the analysis tool.
 
 ## Integration Life Cycle
@@ -167,13 +167,125 @@ public AlertReport getAlerts(String analysisTool){
 	
 ```
 
+
+
+
 ### Configuration Service
 
 <table>
-<tr><td>Configure  the Platform Analysis</td><td>PUT</td> <td> /api/analysis/alert/list/{AnalysisToolName}</td></tr>
+<tr><td>Configure the Platform Analysis</td><td>PUT</td> <td>/api/analysis/configure</td></tr>
 <tr> <td>AnalysisToolName</td><td colspan="2">Name of the analysis tool</td></tr>
-<tr><td colspan="3">Retrive Alerts form the platform for a specific analysis tool</td></tr>
+<tr><td colspan="3">Configure the Analysis Tool ot Platform level for a specific project. This configuration consists to define URL of ebedev visulation provided by the analysis tool for the project?</td></tr>
 </table>
+
+NB : The Analysis COnfiguration input data required an projectAnalysisId. This id is provided by the platform as properties of the ANALYSIS_ENABLE and ANALYSIS_DESABLE notification message.
+
+**Input Data :**
+
+```json
+{
+  "cards": [
+    {
+      "cardUrl": "string",
+      "label": "string",
+      "preferedHeight": 0,
+      "preferedWidth": 0
+    }
+  ],
+  "configurationUrl": "string",
+  "projectAnalysisId": 0,
+  "viewUrl": "string"
+}
+```
+
+
+**Java Client Implementation : **
+```java
+
+public class AnalysisConfiguration {
+	private Long projectAnalysisId;
+	private String viewUrl;
+	private String configurationUrl;
+	private List<CardConfiguration> cards = new ArrayList<>();
+
+	public AnalysisConfiguration() {
+	}
+	... get and set
+}	
+
+public class CardConfiguration {
+
+	private String cardUrl;
+	private String label;
+
+	private Integer preferedWidth;	
+	private Integer preferedHeight;
+	
+	public CardConfiguration(){
+		
+	}
+... get and set
+}	
+
+public void configureAnalysisTool(AnalysisConfiguration service){
+	RestTemplate restTemplate = new RestTemplate();
+	try {
+		restTemplate.put(serverURL +"/api/analysis/configure", service);
+	} catch (Exception e) {
+		e.printStackTrace();
+		return;
+	}
+}
+	
+```
+#### Suscribe to Alerts
+
+<table>
+<tr><td>Alert Suscribtion</td><td>PUT</td> <td>/api/analysis/configure</td></tr>
+<tr><td colspan="3">Allow an analysis tool to suscribe to a new alert related to a specific project</td></tr>
+</table>
+
+
+**Input Data :**
+
+```json
+{
+  "analysisTool": "string",
+  "eventType": "ANALYSIS_ENABLE",
+  "projectId": 0,
+  "properties": [
+    {
+      "property": "string",
+      "value": "string"
+    }
+  ]
+}
+```
+
+
+#### Unsuscribe to Alerts
+
+<table>
+<tr><td>Alert Unsuscribe</td><td>PUT</td> <td>/api/analysis/alert/unsubscribe</td></tr>
+<tr><td colspan="3">Alow the analysis tool to unsuscribe to an alerte</td></tr>
+</table>
+
+
+**Input Data :**
+
+```json
+{
+  "analysisTool": "string",
+  "eventType": "ANALYSIS_ENABLE",
+  "projectId": 0,
+  "properties": [
+    {
+      "property": "string",
+      "value": "string"
+    }
+  ]
+}
+```
 
 
 ## Platform Querying Services
