@@ -313,42 +313,17 @@ The list of available services can be consulted via swagger directly on deployed
 
 Some example of available services :
 
-GET /api/measure/findall
-List all measures
-
-GET /api/measure/{id}
-information related to a specific measure
-
-GET /api/measure-properties/{id}
-List of scope properties associated with one measure
-
-GET /api/projects
-List all projects all projects
-
-GET /api/projects/{id}
-Information related to a specific project
-
-GET /api/phases/byproject/{id}
-Get phases of a specific project
-
-GET /api/phases/{id}
-Information of a specific phase
-
-GET /api/measure-instances
-List of all measure instances
-
-GET /api/measure-instances/{id}
-Information of a specific measure instance
-
-GET /api/project-measure-instances/{id}
-List of measure instances of a specified project
-
-GET /api/measure-instance/scheduling/execute/{id}
-Execute a specific measure
-
-GET /api/measure-instance/scheduling/start/{id}
-Activate scheduling of a specific measure
-
-GET /api/measure-instance/scheduling/stop/{id}
-Deactivate scheduling of a specific measure
+* GET /api/measure/findall : List all measures
+* GET /api/measure/{id} : information related to a specific measure
+* GET /api/measure-properties/{id} : List of scope properties associated with one measure
+* GET /api/projects : List all projects all projects
+* GET /api/projects/{id} : Information related to a specific project
+* GET /api/phases/byproject/{id} : Get phases of a specific project
+* GET /api/phases/{id} : Information of a specific phase
+* GET /api/measure-instances : List of all measure instances
+* GET /api/measure-instances/{id} : Information of a specific measure instance
+* GET /api/project-measure-instances/{id} : List of measure instances of a specified project
+* GET /api/measure-instance/scheduling/execute/{id} : Execute a specific measure
+* GET /api/measure-instance/scheduling/start/{id} : Activate scheduling of a specific measure
+* GET /api/measure-instance/scheduling/stop/{id} : Deactivate scheduling of a specific measure
 
