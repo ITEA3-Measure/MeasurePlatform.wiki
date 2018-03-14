@@ -16,10 +16,10 @@ This Measure platform is organised by Projects. It must be the same for analysis
 ## Embedded View
 In order to integrate deeply the analysis tool to the Measure Platform, the analysis tools has to provide some web pages which will be embedded to the platform web application.
 
+Each of this view are defined on platform side by a specific url. For project specific views, this url are different for each projects.
+
 #### Global Configuraiton Page (optional)
 If the analysis tool require a way to provide some configuration interface which will be shared by all project, it can provide a globalconfiguration web page.
-
-Each of this view are defined on platform side by a specific url. For project specific views, this url are different for each projects.
 
 #### Project Specific Configuraiton Page
 Consfiguration page which are specific for each project. 
