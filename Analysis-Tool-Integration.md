@@ -8,8 +8,6 @@ In order to support a large set of analyses services and do not limite to it a s
 * The Measure platform provide a REST API which allow analysis tool to register it on the platform, to recivde notification from the platform and access to informations related to project defined and measure collected by the platform.
 * On her side , the analysis tool provide some web pages which will be embedded into the platform web application.
 
-[[https://s13.postimg.org/ts1f7y87b/nalysis_Tool_Integratin_Overview.png]]
-
 This Measure platform is organised by Projects. It must be the same for analysis tools that can be deployed or not in each projects. When a project decide to activate an analysis tool, the tools have to provide specific analysis services to the project scoped by the project configuration.
 
 
@@ -41,7 +39,6 @@ Optional small view which can be integrated to projects dashboards in order to p
 
 * **Analyse the Project** : When configured, the analysis tool can start is analysis work for the specific project. In order to perform this work, the analysis tool can explore the project configuration using the various services provided by the Measure platform. It can also configure new Alerts to recived notification when the project configuration changed 
 
-[[https://s13.postimg.org/7g3mekgt3/Analysis_Tool_Life_Cycle.png]]
 
 ### Registration Service
 
@@ -255,7 +252,7 @@ public void configureAnalysisTool(AnalysisConfiguration service){
 #### Suscribe to Alerts
 
 <table>
-<tr><td>Alert Suscribtion</td><td>PUT</td> <td>/api/analysis/configure</td></tr>
+<tr><td>Alert Suscribtion</td><td>PUT</td> <td>/api/analysis/alert/subscribe</td></tr>
 <tr><td colspan="3">Allow an analysis tool to suscribe to a new alert related to a specific project</td></tr>
 </table>
 
