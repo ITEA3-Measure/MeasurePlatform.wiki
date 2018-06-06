@@ -62,6 +62,6 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 1. **Start MySQL**
 1. **Start Elasticsearch :** ./elasticsearch-5.4.0/bin/elasticsearch
 1. **Start Kibana:**./kibana-5.4.0/bin/kibana
-1. **Start the Measure platform :** java -jar measure-platform-{version}.jar
+1. **Start the Measure platform :** java -jar measure-platform-{version}.war
 
 To access to the platform : http://localhost:80/#/
